@@ -1,0 +1,3030 @@
+{
+ "file": "260001_00_AL_XXXX_MD_XXX_NNN_01_000.ifc",
+ "schema": "IFC4X3_ADD2",
+ "object_count": 241,
+ "objects": [
+  {
+   "GlobalId": "007j4aXvaP6JU1jVzg4cn1",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_001_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "09Hf4IfFdkHCdAnL8tujDB",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_010_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "09gBs0pWws9Zr5lhoqpqBr",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_011_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "09p2wguphGf9u5axolhFmO",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_DGB_001_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0B$P4zp1rLzJOslUnnl5Xc",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_006_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0EWvM2md2R2MCc4n8R15qK",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_004_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0JOR2kPvscM4jKPE$DeP69",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "AL-AKS-AKS_SISTEMI_01",
+   "storey": "AL-BNK-B01",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0KS$8ozeHBTxgE484Cz_Ih",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_003_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0LbfbqFl$ZWZiqIUm2Hz2J",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_006_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0NGmU$A1$zBpFvUC_2aGgk",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_010_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0S7SG1$9gPg3HgK67eS3OA",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_013_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0SpApoYkLIq17IjUY_EyOG",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_006_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0ZTNKNd6UaDz0pHczxQE00",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_008_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0bCLg_7P2MMQgS13DIwV06",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_001_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0epfK0RYRsr6ueTvoMPbkB",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_005_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0mF8X3jKsSmKKB_W45ggPG",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_010_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0ma76erHtyCYO9dC01L704",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_002_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0nmbf0VwOOnFodufnfahG4",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_005_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oi20QI9E7dFER2tyedLmi",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_006_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0qU7seUNRaMEg84qwZWK0b",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_005_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0tV3rEsbmOg0aS0mM46DYf",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_006_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0zQ5G2bQCCwG6QpDhF7860",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_006_P03",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1$5tfFyYHwwvewyOQ_ckIN",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_003_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "13hbneIIsCRYAIjo_zchf6",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_006_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "15Z0v90RiHrPC20026FoKR",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "AL-BNK-K00",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 0.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1156.96
+    }
+   }
+  },
+  {
+   "GlobalId": "17JilFfgJlqnw3rgVRzjkj",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_011_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "19H7jJB5ABSE437by_68iP",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_004_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1AEKAaKhJqFX3oKib1GJew",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_004_P03",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1Akw7BzoaqANeZM7zVR2$$",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_009_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1BMWeib2Rk_bjsidAdIcKX",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_001_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1CkGpqg2NZMuulFtgn5LXH",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_006_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1DlTyP0ovGPcqnRMJ$3ub0",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_003_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1EhPJLGiUl$vFmNKVvGqPg",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_004_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1FK_XSAkjMJ$INc39ojacA",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_002_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1FUOAFthNoiYarpBwj1RdM",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_013_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1KRCTI9rqAQu6lJceKjNzc",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_003_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1MY$ShUYqdjeRNIofPm03B",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_005_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1P2cgdYWH2UQd1ZtUkRUr$",
+   "class": "IfcSite",
+   "PredefinedType": "Yapı parseli",
+   "Name": "AL-SAH-260001_PARSEL",
+   "storey": null,
+   "psets": {
+    "ProjectGlobalPositioning": {
+     "CRSMapProjection": "Transverse Mercator (Gauss-Krüger 3°)",
+     "CRSMapZone": "TM30 (DOM 30°)",
+     "CRSVerticalDatum": "TUDKA99"
+    },
+    "Pset_Address": {
+     "AddressLines": [
+      "Abide-i Hürriyet mevkii, Şişli Mah."
+     ],
+     "PostalBox": "BELİRLENECEK",
+     "Region": "Şişli",
+     "Town": "İstanbul"
+    },
+    "Pset_LandRegistration": {
+     "LandID": "1039/24",
+     "LandTitleID": "BELİRLENECEK"
+    },
+    "Pset_SiteCommon": {
+     "FloorAreaRatio": 1.39,
+     "Reference": "Project Information",
+     "SiteCoverageRatio": 0.348,
+     "TotalArea": 6070.88
+    },
+    "TREpys_ParselOzellikSeti": {
+     "CekmeArka": 15.0,
+     "CekmeOn": 8.0,
+     "CekmeYan": 20.0,
+     "KAKS": 1.39,
+     "TAKS": 0.348
+    }
+   }
+  },
+  {
+   "GlobalId": "1P2cgdYWH2UQd1ZtUkRUry",
+   "class": "IfcBuilding",
+   "PredefinedType": null,
+   "Name": "AL-BNA-00_PIXELS_REFUSE_ORDER",
+   "storey": null,
+   "psets": {
+    "Pset_Address": {
+     "AddressLines": [
+      "Abide-i Hürriyet mevkii, Şişli Mah."
+     ],
+     "PostalBox": "BELİRLENECEK",
+     "Region": "Şişli",
+     "Town": "İstanbul"
+    },
+    "Pset_BuildingCommon": {
+     "BuildingID": "260001-00",
+     "ConstructionMethod": "Yeni inşaat",
+     "FireProtectionClass": "Yüksek bina (BYKHY, yapı yüksekliği > 21.50 m)",
+     "GrossPlannedArea": 10360.58,
+     "IsLandmarked": "UNKNOWN",
+     "IsPermanentID": false,
+     "NetPlannedArea": 9531.73,
+     "NumberOfStoreys": 3,
+     "OccupancyType": "Karma kullanım (ofis, konut, ticari, otopark)",
+     "Reference": "Project Information"
+    },
+    "Qto_BuildingBaseQuantities": {
+     "EavesHeight": 24500.0,
+     "FootPrintArea": 852.74,
+     "GrossFloorArea": 10360.58,
+     "Height": 24500.0,
+     "NetFloorArea": 9531.73
+    },
+    "TREpys_EmsalOzellikSeti": {
+     "EmsalArtirim": 0.0,
+     "EmsalDahil": 8436.99,
+     "EmsalHaric": 1923.59
+    }
+   }
+  },
+  {
+   "GlobalId": "1P2cgdYWH2UQd1ZtUkRUrz",
+   "class": "IfcProject",
+   "PredefinedType": "Bina projesi",
+   "Name": "260001",
+   "storey": null,
+   "psets": {}
+  },
+  {
+   "GlobalId": "1Q4NpsZ2S88LVM3Ng5bkbb",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_006_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1SgXZp$M7I7qoqH23zyQ44",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_010_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1VzKs2ZS11L7Vh9mW_K2qa",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_009_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1YEdWKVtUsdHpxj0zFExN9",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_002_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1Z5SM_9REuT3sZWZAO0rgU",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_009_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1ZtniLJZbepd6LLWE1l7gp",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_005_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1azEooz72wDTlxtK_y6T0u",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_005_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1fDrwRfCr678uhIvMDHjin",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_001_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1hKl$qQdiJB4SQUPyna7x5",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_008_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1izczTWVhhoVJ2FLikuq9e",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_001_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1oJU1mLHwTJkgApwUDdVMy",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_007_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1oTfwgSYyLnPwbugF7ChaT",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_012_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1rpd44FSEwFqvCYF1SqI0T",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_007_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1sV7TEe7rrJ$8X7AEtNpdk",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_002_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1tuya1V8Ol0yNh7txVemed",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_009_P03",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1vjqnEcwtR7wUaU0Q2pcSz",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_DGB_004_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1x9P4cItdLKnwGm5RqfHDK",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_001_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1xBmlmQe$UtaOxpUAMyLgQ",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_010_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1xIrylgdqXpziAH6OyszkP",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_003_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1y7PopSanyrlQkwUEi5Eh9",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_007_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "1yJP2hWlgzzMwxyRZcEYpO",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_009_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2$Jegg0M3amxO_4QR6haAN",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_007_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "20LLFXIZsdfBi0dGgJWPxd",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_007_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "210_X8SpOgAbVuAwVljs9X",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_003_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "231qYGVUBLnqXowqLvvR2v",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_006_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "23Y0Dvyip_WPjaSjpCy6EW",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_004_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "23hs0s_0uAiOtcM1YuXuxZ",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_004_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "25EmynjkqcnQ76NEubhw2l",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_DGB_001_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "25GXyzlZS5LtScWVuXIWOB",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_006_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "25VLVB$pVNWnco0bnq9726",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_004_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2AXdIvtN8nbFfw5mb8g62J",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_DGB_003_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2Ay8ocPHFn0kUGYRVHNsUR",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_008_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2BNFCAtOReOidGOqsyETjv",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_002_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2CHcFRnUw8PVMCr7lV2qy8",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_002_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2D4sApuLAAY6Woa7YcSsaL",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_004_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2FZobbGvvRQ6egqkEy0ofP",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_003_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2H$shhFaYQS0zGXJ5PPbrj",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_005_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2In4Q7WFgGggzXOPqp08Cy",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_009_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2IunkmJ6DSRGtUrKZHWfPq",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_011_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2NetRmMvn59b_$t_WXf7yp",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_005_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2PgO36aT2WsQLPAD7TxLvb",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_014_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2RscIPD9Y_AQ3ZAwoCKfh1",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_005_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2TovzNCdxPHghuv5T$MgFU",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_005_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2X2mmMxxNVtwZ2skTcC3xT",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_001_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2XdE77lB$qLTBe8rfXyYdC",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_001_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2bP6I0F9cpGGuO8A2$XiS5",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_008_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2cS3fe7_3Yoot5Yejcjn3H",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_008_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2dy_2oRmsZ3MFiz1hNt1iw",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_003_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2e6aMuCo5Wa4SuS$epDVdv",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_009_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2i7YBqc$A4jwLTtIs_BVJT",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_003_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2l8QOFksgrcIX5BPSsLQrD",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_009_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdn34",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "AL-BNK-K06",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 21000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1304.22
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdn35",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "AL-BNK-K07",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 24500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 0.0
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdn38",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "AL-BNK-K02",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 7000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 927.69
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdn39",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "AL-BNK-K03",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 10500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1013.99
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdn3A",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "AL-BNK-K04",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 14000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1304.22
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdn3B",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "AL-BNK-K05",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 17500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1270.44
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdn3F",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "AL-BNK-K01",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 3500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 784.52
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpJ5",
+   "class": "IfcPavement",
+   "PredefinedType": "FLEXIBLE",
+   "Name": "AL-ASF-K00_YOL_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PavementCommon": {
+     "Reference": "AL-ASFALT YOL 45cm",
+     "Status": [
+      "EXISTING"
+     ]
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpK2",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_005",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2799.995219
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 9400.224731,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.125636,
+     "Length": 9400.224731,
+     "NetCrossSectionArea": 0.125636,
+     "OuterSurfaceArea": 11.812671
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpK4",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2546.910112
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 24800.592908,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.125636,
+     "Length": 24800.592908,
+     "NetCrossSectionArea": 0.125636,
+     "OuterSurfaceArea": 31.165344
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpK7",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2726.697346
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 24800.592908,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.125636,
+     "Length": 24800.592908,
+     "NetCrossSectionArea": 0.125636,
+     "OuterSurfaceArea": 31.165344
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpK9",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2367.122878
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 24800.592908,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.125636,
+     "Length": 24800.592908,
+     "NetCrossSectionArea": 0.125636,
+     "OuterSurfaceArea": 31.165344
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKC",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_ABC_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-ATIKSU MUAYENE BACASI Ø120 h=3.6"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.533156,
+     "GrossVolume": 0.0256,
+     "NetSurfaceArea": 49.503358,
+     "NetVolume": 2.514609
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKD",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_ABC_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-ATIKSU MUAYENE BACASI Ø120 h=3.6"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.533156,
+     "GrossVolume": 0.0256,
+     "NetSurfaceArea": 49.503358,
+     "NetVolume": 2.514609
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKE",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2187.335644
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 5400.129101,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.125636,
+     "Length": 5400.129101,
+     "NetCrossSectionArea": 0.125636,
+     "OuterSurfaceArea": 6.786002
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKI",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_ABC_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-ATIKSU MUAYENE BACASI Ø120 h=3.6"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.533156,
+     "GrossVolume": 0.0256,
+     "NetSurfaceArea": 49.503358,
+     "NetVolume": 2.514609
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKJ",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_ABC_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-ATIKSU MUAYENE BACASI Ø120 h=3.6"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.533156,
+     "GrossVolume": 0.0256,
+     "NetSurfaceArea": 49.503358,
+     "NetVolume": 2.514609
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKK",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ASB_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -3371.059671
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 24800.687632,
+     "Reference": "AL-ATIKSU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.070675,
+     "Length": 24800.687632,
+     "NetCrossSectionArea": 0.070675,
+     "OuterSurfaceArea": 23.374097
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKN",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ASB_005",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -3449.995841
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 9400.260635,
+     "Reference": "AL-ATIKSU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.070675,
+     "Length": 9400.260635,
+     "NetCrossSectionArea": 0.070675,
+     "OuterSurfaceArea": 8.859537
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKP",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ASB_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -3177.44265
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 24800.687632,
+     "Reference": "AL-ATIKSU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.070675,
+     "Length": 24800.687632,
+     "NetCrossSectionArea": 0.070675,
+     "OuterSurfaceArea": 23.374097
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKU",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ASB_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2983.825628
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 24800.687632,
+     "Reference": "AL-ATIKSU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.070675,
+     "Length": 24800.687632,
+     "NetCrossSectionArea": 0.070675,
+     "OuterSurfaceArea": 23.374097
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKZ",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ASB_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2790.208607
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 5400.149726,
+     "Reference": "AL-ATIKSU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.070675,
+     "Length": 5400.149726,
+     "NetCrossSectionArea": 0.070675,
+     "OuterSurfaceArea": 5.089521
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKf",
+   "class": "IfcKerb",
+   "PredefinedType": "Bordür",
+   "Name": "AL-BRD-K00_BRD_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_KerbCommon": {
+     "CombinedKerbGutter": false,
+     "Mountable": false
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKo",
+   "class": "IfcKerb",
+   "PredefinedType": "Bordür",
+   "Name": "AL-BRD-K00_BRD_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_KerbCommon": {
+     "CombinedKerbGutter": false,
+     "Mountable": false
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKx",
+   "class": "IfcPavement",
+   "PredefinedType": "RIGID",
+   "Name": "AL-ASF-K00_ALKALDIRIM30cm_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PavementCommon": {
+     "Reference": "AL-KALDIRIM 30cm",
+     "Status": [
+      "EXISTING"
+     ]
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpKy",
+   "class": "IfcPavement",
+   "PredefinedType": "RIGID",
+   "Name": "AL-ASF-K00_ALKALDIRIM30cm_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PavementCommon": {
+     "Reference": "AL-KALDIRIM 30cm",
+     "Status": [
+      "EXISTING"
+     ]
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpL$",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_YBC_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-YAĞMUR SUYU BACASI Ø120 h=2.9"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.533156,
+     "GrossVolume": 0.0256,
+     "NetSurfaceArea": 41.113342,
+     "NetVolume": 2.089359
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpL2",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_010",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1341.2625
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 391.2625,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.008106,
+     "Length": 391.2625,
+     "NetCrossSectionArea": 0.008106,
+     "OuterSurfaceArea": 0.124885
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpL6",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "VALVECHAMBER",
+   "Name": "AL-DOE-K00_VOD_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-VANA ODASI 120x120"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 3.12,
+     "GrossVolume": 0.072,
+     "NetSurfaceArea": 23.2608,
+     "NetVolume": 1.089792
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpL7",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_009",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1448.77
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 1411.88125,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.008106,
+     "Length": 1411.88125,
+     "NetCrossSectionArea": 0.008106,
+     "OuterSurfaceArea": 0.450652
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpL8",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_007",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1448.77
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 5470.61875,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.008106,
+     "Length": 5470.61875,
+     "NetCrossSectionArea": 0.008106,
+     "OuterSurfaceArea": 1.746144
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLB",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_008",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1448.77
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 5682.0,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.008106,
+     "Length": 5682.0,
+     "NetCrossSectionArea": 0.008106,
+     "OuterSurfaceArea": 1.813614
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLC",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_006",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1341.2625
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 391.2625,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.008106,
+     "Length": 391.2625,
+     "NetCrossSectionArea": 0.008106,
+     "OuterSurfaceArea": 0.124885
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLF",
+   "class": "IfcFireSuppressionTerminal",
+   "PredefinedType": "FIREHYDRANT",
+   "Name": "AL-YST-K00_HDR_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_FireSuppressionTerminalTypeCommon": {
+     "Reference": "AL-YERÜSTÜ YANGIN HİDRANTI DN100"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLH",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_005",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1448.77
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 1411.88125,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.008106,
+     "Length": 1411.88125,
+     "NetCrossSectionArea": 0.008106,
+     "OuterSurfaceArea": 0.450652
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLM",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1473.56
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 17909.5125,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 17909.5125,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 8.574693
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLO",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1473.56
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 47319.025,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 47319.025,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 22.655342
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLR",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1473.56
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 10319.025,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 10319.025,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 4.94053
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLT",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ISB_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1473.56
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 17909.5125,
+     "Reference": "AL-İÇME SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 17909.5125,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 8.574693
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLX",
+   "class": "IfcWasteTerminal",
+   "PredefinedType": "GULLYSUMP",
+   "Name": "AL-ATK-K00_IZG_007",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_WasteTerminalTypeCommon": {
+     "Reference": "AL-YAĞMUR IZGARASI 50x50"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLY",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_012",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2514.963237
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 3054.094766,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 3054.094766,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 1.462236
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpL_",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_YBC_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-YAĞMUR SUYU BACASI Ø120 h=2.9"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.533156,
+     "GrossVolume": 0.0256,
+     "NetSurfaceArea": 41.113342,
+     "NetVolume": 2.089359
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLb",
+   "class": "IfcWasteTerminal",
+   "PredefinedType": "GULLYSUMP",
+   "Name": "AL-ATK-K00_IZG_006",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_WasteTerminalTypeCommon": {
+     "Reference": "AL-YAĞMUR IZGARASI 50x50"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLc",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_011",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2432.872607
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 3011.388381,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 3011.388381,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 1.441789
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLf",
+   "class": "IfcWasteTerminal",
+   "PredefinedType": "GULLYSUMP",
+   "Name": "AL-ATK-K00_IZG_005",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_WasteTerminalTypeCommon": {
+     "Reference": "AL-YAĞMUR IZGARASI 50x50"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLg",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_010",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2350.770559
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 2970.386517,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 2970.386517,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 1.422158
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLj",
+   "class": "IfcWasteTerminal",
+   "PredefinedType": "GULLYSUMP",
+   "Name": "AL-ATK-K00_IZG_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_WasteTerminalTypeCommon": {
+     "Reference": "AL-YAĞMUR IZGARASI 50x50"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLk",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_009",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2254.965588
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 2924.800806,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 2924.800806,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 1.400332
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLn",
+   "class": "IfcWasteTerminal",
+   "PredefinedType": "GULLYSUMP",
+   "Name": "AL-ATK-K00_IZG_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_WasteTerminalTypeCommon": {
+     "Reference": "AL-YAĞMUR IZGARASI 50x50"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLo",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_008",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2172.826121
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 2887.738365,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 2887.738365,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 1.382588
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLr",
+   "class": "IfcWasteTerminal",
+   "PredefinedType": "GULLYSUMP",
+   "Name": "AL-ATK-K00_IZG_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_WasteTerminalTypeCommon": {
+     "Reference": "AL-YAĞMUR IZGARASI 50x50"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLs",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_007",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2076.96657
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 2846.946861,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 2846.946861,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 1.363058
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLu",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_YBC_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-YAĞMUR SUYU BACASI Ø120 h=2.9"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.533156,
+     "GrossVolume": 0.0256,
+     "NetSurfaceArea": 41.113342,
+     "NetVolume": 2.089359
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLv",
+   "class": "IfcWasteTerminal",
+   "PredefinedType": "GULLYSUMP",
+   "Name": "AL-ATK-K00_IZG_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_WasteTerminalTypeCommon": {
+     "Reference": "AL-YAĞMUR IZGARASI 50x50"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLw",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_006",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1981.067991
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 2808.900811,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.018239,
+     "Length": 2808.900811,
+     "NetCrossSectionArea": 0.018239,
+     "OuterSurfaceArea": 1.344842
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpLz",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_YBC_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-YAĞMUR SUYU BACASI Ø120 h=2.9"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.533156,
+     "GrossVolume": 0.0256,
+     "NetSurfaceArea": 41.113342,
+     "NetVolume": 2.089359
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpM0",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_TLB_006",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-TELEKOM MUHAFAZA BORUSU Ø100"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 9442.0,
+     "OuterSurfaceArea": 2.966292
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpM2",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "INSPECTIONCHAMBER",
+   "Name": "AL-DOE-K00_TMH_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-TELEKOM MENHOLÜ 80x60"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 1.1,
+     "GrossVolume": 0.024,
+     "NetSurfaceArea": 8.1608,
+     "NetVolume": 0.340512
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpM3",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "INSPECTIONCHAMBER",
+   "Name": "AL-DOE-K00_TMH_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-TELEKOM MENHOLÜ 80x60"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 1.1,
+     "GrossVolume": 0.024,
+     "NetSurfaceArea": 8.1608,
+     "NetVolume": 0.340512
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpM4",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_TLB_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-TELEKOM MUHAFAZA BORUSU Ø100"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 60200.0,
+     "OuterSurfaceArea": 18.912388
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpM6",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_TLB_005",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-TELEKOM MUHAFAZA BORUSU Ø100"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 33000.0,
+     "OuterSurfaceArea": 10.367256
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpM8",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_TLB_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-TELEKOM MUHAFAZA BORUSU Ø100"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 33000.0,
+     "OuterSurfaceArea": 10.367256
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMA",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_TLB_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-TELEKOM MUHAFAZA BORUSU Ø100"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 9442.0,
+     "OuterSurfaceArea": 2.966292
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMC",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "INSPECTIONCHAMBER",
+   "Name": "AL-DOE-K00_EMH_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-ELEKTRİK MENHOLÜ 100x80"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 1.78,
+     "GrossVolume": 0.04,
+     "NetSurfaceArea": 12.6968,
+     "NetVolume": 0.559072
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMD",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "INSPECTIONCHAMBER",
+   "Name": "AL-DOE-K00_EMH_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-ELEKTRİK MENHOLÜ 100x80"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 1.78,
+     "GrossVolume": 0.04,
+     "NetSurfaceArea": 12.6968,
+     "NetVolume": 0.559072
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpME",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_TLB_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-TELEKOM MUHAFAZA BORUSU Ø100"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 60200.0,
+     "OuterSurfaceArea": 18.912388
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMH",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_ELB_009",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-ELEKTRİK MUHAFAZA BORUSU Ø110"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 8662.0,
+     "OuterSurfaceArea": 2.721248
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMJ",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "INSPECTIONCHAMBER",
+   "Name": "AL-DOE-K00_EMH_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-ELEKTRİK MENHOLÜ 100x80"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 1.78,
+     "GrossVolume": 0.04,
+     "NetSurfaceArea": 12.6968,
+     "NetVolume": 0.559072
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpML",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_ELB_007",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-ELEKTRİK MUHAFAZA BORUSU Ø110"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 55300.0,
+     "OuterSurfaceArea": 17.373007
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMN",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_ELB_008",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-ELEKTRİK MUHAFAZA BORUSU Ø110"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 37700.0,
+     "OuterSurfaceArea": 11.843804
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMP",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_ELB_005",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-ELEKTRİK MUHAFAZA BORUSU Ø110"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 37700.0,
+     "OuterSurfaceArea": 11.843804
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMR",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_ELB_006",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-ELEKTRİK MUHAFAZA BORUSU Ø110"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 8662.0,
+     "OuterSurfaceArea": 2.721248
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMT",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_ELB_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-ELEKTRİK MUHAFAZA BORUSU Ø110"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 8662.0,
+     "OuterSurfaceArea": 2.721248
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMV",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_ELB_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-ELEKTRİK MUHAFAZA BORUSU Ø110"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 55300.0,
+     "OuterSurfaceArea": 17.373007
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMX",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_ELB_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-ELEKTRİK MUHAFAZA BORUSU Ø110"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 55300.0,
+     "OuterSurfaceArea": 17.373007
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMZ",
+   "class": "IfcCableCarrierSegment",
+   "PredefinedType": "CONDUITSEGMENT",
+   "Name": "AL-KTS-K00_ELB_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_CableCarrierSegmentTypeCommon": {
+     "Reference": "AL-ELEKTRİK MUHAFAZA BORUSU Ø110"
+    },
+    "Qto_CableCarrierSegmentBaseQuantities": {
+     "CrossSectionArea": 0.007853,
+     "Length": 37700.0,
+     "OuterSurfaceArea": 11.843804
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpM_",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_DGB_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1061.47
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 46922.2125,
+     "Reference": "AL-DOĞALGAZ BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.012666,
+     "Length": 46922.2125,
+     "NetCrossSectionArea": 0.012666,
+     "OuterSurfaceArea": 18.721131
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMb",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_PBC_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-PARSEL BACASI Ø90 h=2.4"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.354073,
+     "GrossVolume": 0.01353,
+     "NetSurfaceArea": 27.979591,
+     "NetVolume": 1.277279
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMc",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_014",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2376.049339
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 7950.921736,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.04908,
+     "Length": 7950.921736,
+     "NetCrossSectionArea": 0.04908,
+     "OuterSurfaceArea": 6.244639
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMg",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_YGB_013",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2224.259962
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 5061.968392,
+     "Reference": "AL-YAĞMUR SUYU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.04908,
+     "Length": 5061.968392,
+     "NetCrossSectionArea": 0.04908,
+     "OuterSurfaceArea": 3.975661
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMk",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "MANHOLE",
+   "Name": "AL-DOE-K00_PBC_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-PARSEL BACASI Ø90 h=2.4"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 0.354073,
+     "GrossVolume": 0.01353,
+     "NetSurfaceArea": 27.979591,
+     "NetVolume": 1.277279
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMl",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ASB_007",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2837.069703
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 9868.765186,
+     "Reference": "AL-ATIKSU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.032424,
+     "Length": 9868.765186,
+     "NetCrossSectionArea": 0.032424,
+     "OuterSurfaceArea": 6.29994
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMo",
+   "class": "IfcFlowMeter",
+   "PredefinedType": "GASMETER",
+   "Name": "AL-ASY-K00_DRI_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_FlowMeterTypeCommon": {
+     "Reference": "AL-DOĞALGAZ SERVİS KUTUSU + SAYAÇ"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMp",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_ASB_006",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -2198.721487
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 5044.157412,
+     "Reference": "AL-ATIKSU BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.032424,
+     "Length": 5044.157412,
+     "NetCrossSectionArea": 0.032424,
+     "OuterSurfaceArea": 3.220047
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMq",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_DGB_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1030.12
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 9781.98125,
+     "Reference": "AL-DOĞALGAZ BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.003166,
+     "Length": 9781.98125,
+     "NetCrossSectionArea": 0.003166,
+     "OuterSurfaceArea": 1.951419
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMt",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_DGB_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -960.3125
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 1060.3125,
+     "Reference": "AL-DOĞALGAZ BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.003166,
+     "Length": 1060.3125,
+     "NetCrossSectionArea": 0.003166,
+     "OuterSurfaceArea": 0.211523
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMv",
+   "class": "IfcPipeSegment",
+   "PredefinedType": "RIGIDSEGMENT",
+   "Name": "AL-BRS-K00_DGB_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeSegmentOccurrence": {
+     "InvertElevation": -1061.47
+    },
+    "Pset_PipeSegmentTypeCommon": {
+     "Length": 46922.2125,
+     "Reference": "AL-DOĞALGAZ BORUSU"
+    },
+    "Qto_PipeSegmentBaseQuantities": {
+     "GrossCrossSectionArea": 0.012666,
+     "Length": 46922.2125,
+     "NetCrossSectionArea": 0.012666,
+     "OuterSurfaceArea": 18.721131
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpMz",
+   "class": "IfcFireSuppressionTerminal",
+   "PredefinedType": "FIREHYDRANT",
+   "Name": "AL-YST-K00_HDR_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_FireSuppressionTerminalTypeCommon": {
+     "Reference": "AL-YERÜSTÜ YANGIN HİDRANTI DN100"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpN$",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "AL-AYN-K00_YAD_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "AL-YOL AYDINLATMA DİREĞİ 8 m LED 80 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNA",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "BEND",
+   "Name": "AL-BBP-K00_BPR_011",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNC",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "JUNCTION",
+   "Name": "AL-BBP-K00_BPR_009",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNF",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "TRANSITION",
+   "Name": "AL-BBP-K00_BPR_010",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    },
+    "Qto_PipeFittingBaseQuantities": {
+     "Length": 32.54375
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNG",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "BEND",
+   "Name": "AL-BBP-K00_BPR_008",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNK",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "JUNCTION",
+   "Name": "AL-BBP-K00_BPR_006",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNM",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "TRANSITION",
+   "Name": "AL-BBP-K00_BPR_007",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    },
+    "Qto_PipeFittingBaseQuantities": {
+     "Length": 38.89375
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNO",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "JUNCTION",
+   "Name": "AL-BBP-K00_BPR_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNQ",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "TRANSITION",
+   "Name": "AL-BBP-K00_BPR_005",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    },
+    "Qto_PipeFittingBaseQuantities": {
+     "Length": 38.89375
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNW",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "TRANSITION",
+   "Name": "AL-BBP-K00_BPR_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    },
+    "Qto_PipeFittingBaseQuantities": {
+     "Length": 38.89375
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNZ",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "BEND",
+   "Name": "AL-BBP-K00_BPR_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpN_",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "AL-AYN-K00_YAD_002",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "AL-YOL AYDINLATMA DİREĞİ 8 m LED 80 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNb",
+   "class": "IfcPipeFitting",
+   "PredefinedType": "JUNCTION",
+   "Name": "AL-BBP-K00_BPR_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_PipeFittingTypeCommon": {
+     "Reference": "Standard"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNu",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "AL-AYN-K00_YAD_004",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "AL-YOL AYDINLATMA DİREĞİ 8 m LED 80 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNv",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "AL-AYN-K00_YAD_005",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "AL-YOL AYDINLATMA DİREĞİ 8 m LED 80 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNw",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "AL-AYN-K00_YAD_006",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "AL-YOL AYDINLATMA DİREĞİ 8 m LED 80 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNx",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "AL-AYN-K00_YAD_007",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "AL-YOL AYDINLATMA DİREĞİ 8 m LED 80 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNy",
+   "class": "IfcDistributionChamberElement",
+   "PredefinedType": "INSPECTIONCHAMBER",
+   "Name": "AL-DOE-K00_TMH_003",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_DistributionChamberElementCommon": {
+     "Reference": "AL-TELEKOM MENHOLÜ 80x60"
+    },
+    "Qto_DistributionChamberElementBaseQuantities": {
+     "GrossSurfaceArea": 1.1,
+     "GrossVolume": 0.024,
+     "NetSurfaceArea": 8.1608,
+     "NetVolume": 0.340512
+    }
+   }
+  },
+  {
+   "GlobalId": "2lKbRJkt57ceBIrpYcdpNz",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "AL-AYN-K00_YAD_001",
+   "storey": "AL-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "AL-YOL AYDINLATMA DİREĞİ 8 m LED 80 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "2lRgmbwDTaZrVKyoDmuSTg",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_006_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2sD9SB7TNsxUxCxFENGtOm",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_007_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2tfm1ZAqgKjblgExNMqOtg",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_002_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "2y5iMO$$U4n6YO_TN2hSUE",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_001_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3$1Nl2gqkngcLKcsPuoXB3",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_006_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "30mkE5YZvYQUkY8sXi0DHL",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_007_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "31EwfyxMlRrrp$PP$Tmg3S",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_DGB_002_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "32o3B7vlYAUQebtASm1oJp",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_004_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "33vLBemEdMne13o3J$gXq_",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_004_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "39h6wv9hc6V66ZbSCczTqL",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_003_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3AiQt14FfeEsISS1KMxHXt",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_001_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3Atcah5BUSr0GoOxpg7gtJ",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_003_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3Btm_VnlLDfIrMLdlCJweU",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_TLB_004_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3CqszCEOmuXRkEMIzcn52s",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "AL-AKS-AKS_SISTEMI_02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3CrZhH89jGDyGvoOFrAfn7",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_001_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3Ff6So8u0FIpbvRwnlDQGr",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_010_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3Hao3to_95zg$cuX4sxN6Q",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_005_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3JYi$mMEtt$b2imDLu3Lwq",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_002_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3KKBAchHNVg0F5yrj0E$rU",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_003_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3KOJ7H3Xv5zuUIu3HCF_rN",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_014_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3LVBVluPv_ByoFUFAClsDf",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_DGB_003_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3LeGf1cRp0JJdUfXPEnvKY",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_DGB_004_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3MVMfx9i4YbxBIXpOJld3e",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_001_P03",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3NHlOMh1cwKLMfM6Hw4jR_",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "AL-AKS-AKS_SISTEMI_03",
+   "storey": "AL-BNK-K01",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3OOJIpiy_WNWGIKjbvq1GV",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_DGB_002_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3S7E_8G3xgnjccTv3iARFr",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_008_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3TMtU0seyWBji6CvtOa7_b",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_005_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3XzWC9mVGT6QBcK8nclPY3",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_001_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3Yq2e2ptuZ_vSrR6OwXTZt",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_004_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3ZiH_dX$o6mPEaBuZ9hC3w",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_YGB_012_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3Zu5Bv0LOHrPC10026FoQQ",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "AL-BNK-B01",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": -3500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1769.7
+    }
+   }
+  },
+  {
+   "GlobalId": "3_xUXnn7rGUrqkqnl75VUt",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_009_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3elai3vgOHx3Exijz_2v52",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_008_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3gVPYgwl6M2YQMRlQIb3O$",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ASB_007_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3hEVY08gwmWEIfa2ZfWvTi",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_008_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3iZpif4QDa9T0DZ42MaOWO",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_002_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3kpXqfGorT_gs229dR54wU",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_004_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3m1RQVJH5hna5raKSJMA71",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_007_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3pYvIVvfIbp1JflCGkBdrv",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_002_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3puuVch8vFxTXyW$8UNf2O",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_007_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3t03PZa17ivnGxBi46MOrr",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_BPR_011_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3vtGQprICvIrmnvttPjRLz",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "CABLECARRIER",
+   "Name": "AL-DPT-K00_ELB_002_P02",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3wc8zQhLuCjrmT9CeYOvWV",
+   "class": "IfcDistributionPort",
+   "PredefinedType": "PIPE",
+   "Name": "AL-DPT-K00_ISB_002_P01",
+   "storey": "AL-BNK-K00",
+   "psets": {}
+  }
+ ]
+}
