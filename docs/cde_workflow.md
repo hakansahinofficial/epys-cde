@@ -28,13 +28,13 @@ Each discipline works on its own branch:
 git switch permit/wip/MM
 ```
 
-Copy the IFC export into `permit/MM/`. Keep the same file name for every export: Git stores
+Copy the IFC export into `permit/MM/04_BIM Models/`. Keep the same file name for every export: Git stores
 the versions, so a revision number in the name would hide the history. Then:
 
 ```
 python scripts/summarize_ifc.py
 python scripts/run_checks.py --milestone M1-permit
-git add permit/MM
+git add "permit/MM/04_BIM Models"
 git commit -m "MM: export for permit"
 ```
 
@@ -77,7 +77,8 @@ git switch permit-occupancy/wip/MM
 git merge permit-occupancy/shared
 ```
 
-Copy the IFC file from `permit/MM/` to `permit-occupancy/MM/` and continue there. The permit
+Copy the IFC file from `permit/MM/04_BIM Models/` to `permit-occupancy/MM/04_BIM Models/` and
+continue there. The permit
 models stay as they were approved. Operations starts from `permit-occupancy/` in the same way.
 
 The workflow chooses the milestone from the name of the source branch.
