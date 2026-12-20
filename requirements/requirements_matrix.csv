@@ -4,3 +4,4 @@ ALL-002,Map zone of the coordinate system,IfcSite,,ProjectGlobalPositioning,CRSM
 MM-001,Door fire rating,IfcDoor,,Pset_DoorCommon,FireRating,IFCLABEL,MM,permit|asbuilt|occupancy|handover,yes,standard,IFC 4.3 Pset_DoorCommon,
 MM-002,Net floor area of spaces,IfcSpace,,Qto_SpaceBaseQuantities,NetFloorArea,IFCAREAMEASURE,MM,permit|asbuilt,yes,standard,IFC 4.3 Qto_SpaceBaseQuantities,Quantity set
 MM-003,Acoustic rating of partitions,IfcWall,PARTITIONING,Pset_WallCommon,AcousticRating,IFCLABEL,MM,occupancy|handover,no,stakeholder,TO CONFIRM: building owner,"required = no: absence passes, a wrong data type fails"
+MM-004,Wall fire rating,IfcWall,,Pset_WallCommon,FireRating,IFCLABEL,MM,permit|asbuilt|occupancy|handover,yes,standard,IFC 4.3 Pset_WallCommon,

@@ -80,5 +80,24 @@
         </property>
       </requirements>
     </specification>
+    <specification name="MM-004 Wall fire rating" ifcVersion="IFC4X3_ADD2" identifier="MM-004" description="Source (standard): IFC 4.3 Pset_WallCommon">
+      <applicability minOccurs="1" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCWALL</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property dataType="IFCLABEL" cardinality="required">
+          <propertySet>
+            <simpleValue>Pset_WallCommon</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>FireRating</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
   </specifications>
 </ids>
