@@ -29,7 +29,7 @@ import ifcopenshell.util.unit as unit_util
 from bcf.v2.bcfxml import BcfXml
 from ifctester import ids, reporter
 
-from common import DISCIPLINES, IFC_SCHEMA, MILESTONES, ROOT, find_models, use_utf8_output, write_json
+from common import DISCIPLINES, FOLDERS, IFC_SCHEMA, MILESTONES, ROOT, find_models, use_utf8_output, write_json
 
 LISTED_GUIDS = 50  # GlobalIds listed per issue in the reports
 
@@ -257,12 +257,13 @@ def main():
     use_utf8_output()
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--milestone", choices=MILESTONES, default="M1-permit")
-    parser.add_argument("--models", type=Path, default=ROOT / "models")
+    parser.add_argument("--models", type=Path, help="default: the folder of the milestone, for example permit/")
     parser.add_argument("--overlay", type=Path, help="folder whose disciplines replace those in --models (seeded copies)")
     parser.add_argument("--ids", type=Path, default=ROOT / "ids")
     parser.add_argument("--reports", type=Path, default=ROOT / "reports")
     parser.add_argument("--jobs", type=int, default=min(4, os.cpu_count() or 1), help="models checked in parallel")
     args = parser.parse_args()
+    args.models = args.models or ROOT / FOLDERS[args.milestone]
 
     out_dir = args.reports / args.milestone
     out_dir.mkdir(parents=True, exist_ok=True)
