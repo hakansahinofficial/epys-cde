@@ -1,0 +1,3598 @@
+{
+ "file": "260001_00_ZE_XXXX_MD_XXX_NNN_01_000.ifc",
+ "schema": "IFC4X3_ADD2",
+ "object_count": 157,
+ "objects": [
+  {
+   "GlobalId": "025CXcqKOFTCJa7Gb1aNv7",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "ZE-AKS-AKS_SISTEMI_03",
+   "storey": "ZE-BNK-K01",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoH0W",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "ZE-BNK-K03",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 10500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1013.99
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoH0X",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "ZE-BNK-K02",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 7000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 927.69
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoH0Y",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "ZE-BNK-K05",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 17500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1270.44
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoH0Z",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "ZE-BNK-K04",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 14000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1304.22
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoH0c",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "ZE-BNK-K01",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 3500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 784.52
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoH0y",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "ZE-BNK-K07",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 24500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 0.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoH0z",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "ZE-BNK-K06",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 21000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1304.22
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHW3",
+   "class": "IfcGeotechnicalStratum",
+   "PredefinedType": "SOLID",
+   "Name": "ZE-JTK-B01_ZETABAKA2ZeminKilCL_001",
+   "storey": "ZE-BNK-B01",
+   "psets": {
+    "Pset_GeotechnicalStratumCommon": {
+     "IsTopographic": false,
+     "Status": [
+      "OTHER"
+     ],
+     "StratumColour": "Kızıl kahve",
+     "Texture": "Katı, düşük plastisiteli siltli kil (CL)"
+    },
+    "Pset_SolidStratumCapacity": {
+     "CohesionBehaviour": 15.0,
+     "FrictionAngle": 24.0,
+     "HydraulicConductivity": 0.0,
+     "LoadBearingCapacity": 150.0,
+     "NValue": 18,
+     "SwaveVelocity": 250.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHWE",
+   "class": "IfcGeotechnicalStratum",
+   "PredefinedType": "SOLID",
+   "Name": "ZE-JTK-K00_ZETABAKA1ZeminDolgu_001",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_GeotechnicalStratumCommon": {
+     "IsTopographic": true,
+     "Status": [
+      "OTHER"
+     ],
+     "StratumColour": "Kahverengi",
+     "Texture": "Kumlu çakıllı kontrolsüz dolgu"
+    },
+    "Pset_SolidStratumCapacity": {
+     "CohesionBehaviour": 0.0,
+     "FrictionAngle": 26.0,
+     "HydraulicConductivity": 1e-05,
+     "LoadBearingCapacity": 80.0,
+     "NValue": 8,
+     "SwaveVelocity": 180.0
+    },
+    "Pset_SolidStratumComposition": {
+     "CompositeFractions": [
+      "OTHER"
+     ]
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHWK",
+   "class": "IfcGeotechnicalStratum",
+   "PredefinedType": "SOLID",
+   "Name": "ZE-JTK-B01_ZETABAKA3ZeminKumSM_001",
+   "storey": "ZE-BNK-B01",
+   "psets": {
+    "Pset_GeotechnicalStratumCommon": {
+     "IsTopographic": false,
+     "Status": [
+      "OTHER"
+     ],
+     "StratumColour": "Sarı",
+     "Texture": "Orta sıkı - sıkı siltli kum (SM)"
+    },
+    "Pset_SolidStratumCapacity": {
+     "CohesionBehaviour": 2.0,
+     "FrictionAngle": 33.0,
+     "HydraulicConductivity": 5e-06,
+     "LoadBearingCapacity": 250.0,
+     "NValue": 32,
+     "SwaveVelocity": 320.0
+    },
+    "Pset_SolidStratumComposition": {
+     "CompositeFractions": [
+      "OTHER"
+     ]
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHWZ",
+   "class": "IfcGeotechnicalStratum",
+   "PredefinedType": "WATER",
+   "Name": "ZE-JTK-B01_YSS_001",
+   "storey": "ZE-BNK-B01",
+   "psets": {
+    "Pset_GeotechnicalStratumCommon": {
+     "IsTopographic": false,
+     "PiezometricHead": 6500.0,
+     "Status": [
+      "OTHER"
+     ]
+    },
+    "Pset_WaterStratumCommon": {
+     "AnnualRange": 1000.0,
+     "IsFreshwater": true
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHWg",
+   "class": "IfcGeotechnicalStratum",
+   "PredefinedType": "SOLID",
+   "Name": "ZE-JTK-B01_ZETABAKA5KayaGrovak_001",
+   "storey": "ZE-BNK-B01",
+   "psets": {
+    "Pset_GeotechnicalStratumCommon": {
+     "IsTopographic": false,
+     "Status": [
+      "OTHER"
+     ],
+     "StratumColour": "Gri",
+     "Texture": "Trakya Formasyonu, ayrışmış grovak"
+    },
+    "Pset_SolidStratumCapacity": {
+     "CohesionBehaviour": 80.0,
+     "FrictionAngle": 36.0,
+     "HydraulicConductivity": 0.0,
+     "LoadBearingCapacity": 600.0,
+     "NValue": 50,
+     "SwaveVelocity": 760.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHWj",
+   "class": "IfcGeotechnicalStratum",
+   "PredefinedType": "SOLID",
+   "Name": "ZE-JTK-B01_ZETABAKA4ZeminKilCH_001",
+   "storey": "ZE-BNK-B01",
+   "psets": {
+    "Pset_GeotechnicalStratumCommon": {
+     "IsTopographic": false,
+     "Status": [
+      "OTHER"
+     ],
+     "StratumColour": "Koyu kahve",
+     "Texture": "Çok katı - sert kil (CH)"
+    },
+    "Pset_SolidStratumCapacity": {
+     "CohesionBehaviour": 35.0,
+     "FrictionAngle": 25.0,
+     "HydraulicConductivity": 0.0,
+     "LoadBearingCapacity": 300.0,
+     "NValue": 42,
+     "SwaveVelocity": 400.0
+    },
+    "Pset_SolidStratumComposition": {
+     "CompositeFractions": [
+      "OTHER"
+     ]
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHWn",
+   "class": "IfcEarthworksFill",
+   "PredefinedType": "BACKFILL",
+   "Name": "ZE-DGI-K00_DLG_001",
+   "storey": "ZE-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHWu",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Temel kazısı",
+   "Name": "ZE-COG-B01_KAZ_001",
+   "storey": "ZE-BNK-B01",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj0",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_110",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj1",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_109",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj2",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_112",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj3",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_111",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj4",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_106",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj5",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_105",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj6",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_108",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj7",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_107",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj8",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_102",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHj9",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_101",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjA",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_104",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjB",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_103",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjC",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_098",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjD",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_097",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjE",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_100",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjF",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_099",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjK",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_122",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjL",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_121",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjM",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_124",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjN",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_123",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjO",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_118",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjP",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_117",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjQ",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_120",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjR",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_119",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjS",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_114",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjT",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_113",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjU",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_116",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHjV",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_115",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk$",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_083",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk0",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_046",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk1",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_045",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk2",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_048",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk3",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_047",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk4",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_042",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk5",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_041",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk6",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_044",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk7",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_043",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk8",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_038",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk9",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_037",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkA",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_040",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkB",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_039",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkC",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_034",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkD",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_033",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkE",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_036",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkF",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_035",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkG",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_062",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkH",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_061",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkI",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_064",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkJ",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_063",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkK",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_058",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkL",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_057",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkM",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_060",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkN",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_059",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkO",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_054",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkP",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_053",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkQ",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_056",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkR",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_055",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkS",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_050",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkT",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_049",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkU",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_052",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkV",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_051",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkW",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_078",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkX",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_077",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkY",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_080",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkZ",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_079",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHk_",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_084",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHka",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_074",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkb",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_073",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkc",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_076",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkd",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_075",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHke",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_070",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkf",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_069",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkg",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_072",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkh",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_071",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHki",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_066",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkj",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_065",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkk",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_068",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkl",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_067",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkm",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_094",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkn",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_093",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHko",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_096",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkp",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_095",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkq",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_090",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkr",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_089",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHks",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_092",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkt",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_091",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHku",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_086",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkv",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_085",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkw",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_088",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkx",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_087",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHky",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_082",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHkz",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_081",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHl$",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_019",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlA",
+   "class": "IfcEarthworksFill",
+   "PredefinedType": "BACKFILL",
+   "Name": "ZE-DGI-B01_DLG_001",
+   "storey": "ZE-BNK-B01",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlG",
+   "class": "IfcBorehole",
+   "PredefinedType": "Temel sondajı",
+   "Name": "ZE-SND-K00_ZESONDAJ25m_003",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_BoreholeCommon": {
+     "BoreholeState": [
+      "INSTALLED"
+     ],
+     "CapMaterial": "Çelik_S235",
+     "FillingMaterial": "Bentonit-çimento",
+     "GroundwaterDepth": 6500.0,
+     "LiningMaterial": "PVC"
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlH",
+   "class": "IfcBorehole",
+   "PredefinedType": "Temel sondajı",
+   "Name": "ZE-SND-K00_ZESONDAJ25m_002",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_BoreholeCommon": {
+     "BoreholeState": [
+      "INSTALLED"
+     ],
+     "CapMaterial": "Çelik_S235",
+     "FillingMaterial": "Bentonit-çimento",
+     "GroundwaterDepth": 6500.0,
+     "LiningMaterial": "PVC"
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlI",
+   "class": "IfcBorehole",
+   "PredefinedType": "Temel sondajı",
+   "Name": "ZE-SND-K00_ZESONDAJ25m_005",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_BoreholeCommon": {
+     "BoreholeState": [
+      "INSTALLED"
+     ],
+     "CapMaterial": "Çelik_S235",
+     "FillingMaterial": "Bentonit-çimento",
+     "GroundwaterDepth": 6500.0,
+     "LiningMaterial": "PVC"
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlJ",
+   "class": "IfcBorehole",
+   "PredefinedType": "Temel sondajı",
+   "Name": "ZE-SND-K00_ZESONDAJ25m_004",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_BoreholeCommon": {
+     "BoreholeState": [
+      "INSTALLED"
+     ],
+     "CapMaterial": "Çelik_S235",
+     "FillingMaterial": "Bentonit-çimento",
+     "GroundwaterDepth": 6500.0,
+     "LiningMaterial": "PVC"
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlM",
+   "class": "IfcBorehole",
+   "PredefinedType": "Temel sondajı",
+   "Name": "ZE-SND-K00_ZESONDAJ25m_001",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_BoreholeCommon": {
+     "BoreholeState": [
+      "INSTALLED"
+     ],
+     "CapMaterial": "Çelik_S235",
+     "FillingMaterial": "Bentonit-çimento",
+     "GroundwaterDepth": 6500.0,
+     "LiningMaterial": "PVC"
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlW",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_014",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlX",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_013",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlY",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_016",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlZ",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_015",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHl_",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_020",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHla",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_010",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlb",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_009",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlc",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_012",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHld",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_011",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHle",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_006",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlf",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_005",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlg",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_008",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlh",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_007",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHli",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_002",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlj",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_001",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlk",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_004",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHll",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_003",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlm",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_030",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHln",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_029",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlo",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_032",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlp",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_031",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlq",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_026",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlr",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_025",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHls",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_028",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlt",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_027",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlu",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_022",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlv",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_021",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlw",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_024",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlx",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_023",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHly",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_018",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0GymTkS2nCVeJ0feiHoHlz",
+   "class": "IfcPile",
+   "PredefinedType": "BORED",
+   "Name": "ZE-KZK-K00_FKZ_017",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_PileCommon": {
+     "LoadBearing": false,
+     "Reference": "ZE-İKSA FORE KAZIK Ø65 L=12 m",
+     "Status": [
+      "NEW"
+     ]
+    },
+    "Qto_PileBaseQuantities": {
+     "CrossSectionArea": 0.331818,
+     "GrossSurfaceArea": 25.168059,
+     "GrossVolume": 3.981815,
+     "Length": 12000.0,
+     "NetVolume": 3.981917,
+     "OuterSurfaceArea": 24.504423
+    }
+   }
+  },
+  {
+   "GlobalId": "0JOR2kPvscM4jKPE$DeP69",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "ZE-AKS-AKS_SISTEMI_01",
+   "storey": "ZE-BNK-B01",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0KG5uNs2T9iPtfHWynRxKD",
+   "class": "IfcSite",
+   "PredefinedType": "Yapı parseli",
+   "Name": "ZE-SAH-260001_PARSEL",
+   "storey": null,
+   "psets": {
+    "ProjectGlobalPositioning": {
+     "CRSMapProjection": "Transverse Mercator (Gauss-Krüger 3°)",
+     "CRSMapZone": "TM30 (DOM 30°)",
+     "CRSVerticalDatum": "TUDKA99"
+    },
+    "Pset_Address": {
+     "AddressLines": [
+      "Abide-i Hürriyet mevkii, Şişli Mah."
+     ],
+     "PostalBox": "BELİRLENECEK",
+     "Region": "Şişli",
+     "Town": "İstanbul"
+    },
+    "Pset_LandRegistration": {
+     "LandID": "1039/24",
+     "LandTitleID": "BELİRLENECEK"
+    },
+    "Pset_SiteCommon": {
+     "FloorAreaRatio": 1.39,
+     "Reference": "Project Information",
+     "SiteCoverageRatio": 0.348,
+     "TotalArea": 6070.88
+    },
+    "TREpys_ParselOzellikSeti": {
+     "CekmeArka": 15.0,
+     "CekmeOn": 8.0,
+     "CekmeYan": 20.0,
+     "KAKS": 1.39,
+     "TAKS": 0.348
+    }
+   }
+  },
+  {
+   "GlobalId": "0KG5uNs2T9iPtfHWynRxKE",
+   "class": "IfcBuilding",
+   "PredefinedType": null,
+   "Name": "ZE-BNA-00_PIXELS_REFUSE_ORDER",
+   "storey": null,
+   "psets": {
+    "Pset_Address": {
+     "AddressLines": [
+      "Abide-i Hürriyet mevkii, Şişli Mah."
+     ],
+     "PostalBox": "BELİRLENECEK",
+     "Region": "Şişli",
+     "Town": "İstanbul"
+    },
+    "Pset_BuildingCommon": {
+     "BuildingID": "260001-00",
+     "ConstructionMethod": "Yeni inşaat",
+     "FireProtectionClass": "Yüksek bina (BYKHY, yapı yüksekliği > 21.50 m)",
+     "GrossPlannedArea": 10360.58,
+     "IsLandmarked": "UNKNOWN",
+     "IsPermanentID": false,
+     "NetPlannedArea": 9531.73,
+     "NumberOfStoreys": 3,
+     "OccupancyType": "Karma kullanım (ofis, konut, ticari, otopark)",
+     "Reference": "Project Information"
+    },
+    "Qto_BuildingBaseQuantities": {
+     "EavesHeight": 24500.0,
+     "FootPrintArea": 852.74,
+     "GrossFloorArea": 10360.58,
+     "Height": 24500.0,
+     "NetFloorArea": 9531.73
+    },
+    "TREpys_EmsalOzellikSeti": {
+     "EmsalArtirim": 0.0,
+     "EmsalDahil": 8436.99,
+     "EmsalHaric": 1923.59
+    }
+   }
+  },
+  {
+   "GlobalId": "0KG5uNs2T9iPtfHWynRxKF",
+   "class": "IfcProject",
+   "PredefinedType": "Bina projesi",
+   "Name": "260001",
+   "storey": null,
+   "psets": {}
+  },
+  {
+   "GlobalId": "15Z0v90RiHrPC20026FoKR",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "ZE-BNK-K00",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 0.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1156.96
+    }
+   }
+  },
+  {
+   "GlobalId": "1DY8kgYbzjzUoLbjoUyHc6",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "ZE-ACL-B01_ZETABAKA2ZeminKilCL_001_A01",
+   "storey": "ZE-BNK-B01",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "ZE-TABAKA 2 Zemin_Kil_CL"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "ZE-TABAKA 2 Zemin_Kil_CL"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 57600.0,
+     "Width": 50600.0
+    }
+   }
+  },
+  {
+   "GlobalId": "1fAwRwwbMYctD4PFUn$zIj",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "ZE-ACL-K00_ZETABAKA1ZeminDolgu_001_A01",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "ZE-TABAKA 1 Zemin_Dolgu"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "ZE-TABAKA 1 Zemin_Dolgu"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 57600.0,
+     "Width": 50600.0
+    }
+   }
+  },
+  {
+   "GlobalId": "1f_skY_u0jRzSprrzdVbMT",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "ZE-ACL-B01_DLG_001_A01",
+   "storey": "ZE-BNK-B01",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "ZE-GERİ DOLGU RADYE ÇEVRESİ"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "ZE-GERİ DOLGU RADYE ÇEVRESİ"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 55600.0,
+     "Width": 48600.0
+    }
+   }
+  },
+  {
+   "GlobalId": "1gS3HbzIFpBFcYZZD_ay8T",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "ZE-ACL-K00_DLG_001_A01",
+   "storey": "ZE-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "ZE-GERİ DOLGU BODRUM ÇEVRESİ"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "ZE-GERİ DOLGU BODRUM ÇEVRESİ"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 49600.0,
+     "Width": 42617.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3CqszCEOmuXRkEMIzcn52s",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "ZE-AKS-AKS_SISTEMI_02",
+   "storey": "ZE-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3Zu5Bv0LOHrPC10026FoQQ",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "ZE-BNK-B01",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": -3500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1769.7
+    }
+   }
+  }
+ ]
+}
