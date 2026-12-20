@@ -5,7 +5,9 @@ name: CDE checks
 on:
   pull_request:
     paths:
-      - "models/**"
+      - "permit/**"
+      - "permit-occupancy/**"
+      - "operations/**"
       - "requirements/**"
 
 permissions:
