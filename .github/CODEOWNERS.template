@@ -1,0 +1,33 @@
+# TEMPLATE, NOT ACTIVE. GitHub only reads a file named exactly CODEOWNERS.
+# To activate: replace every @PLACEHOLDER with a GitHub username (or @org/team),
+# then rename this file to CODEOWNERS. See docs/branch_protection.md.
+#
+# The LAST matching line wins, so general rules come first.
+#
+# Role placeholders
+#   @TASK-TEAM-xx         task team of discipline xx (ISO 19650 task team)
+#   @LEAD-APPOINTED       lead appointed party
+#   @INSPECTION-FIRM      building inspection firm
+#   @LOCAL-AUTHORITY      local authority
+#   @BUILDING-OWNER       building owner (appointing party)
+#   @BUILDING-MANAGER     building manager (handover)
+
+*                   @LEAD-APPOINTED
+
+/requirements/      @LEAD-APPOINTED @LOCAL-AUTHORITY @BUILDING-OWNER @BUILDING-MANAGER
+/ids/               @LEAD-APPOINTED
+/scripts/           @LEAD-APPOINTED
+/.github/           @LEAD-APPOINTED
+
+/models/MM/         @TASK-TEAM-MM @LEAD-APPOINTED @INSPECTION-FIRM
+/models/IM/         @TASK-TEAM-IM @LEAD-APPOINTED @INSPECTION-FIRM
+/models/ST/         @TASK-TEAM-ST @LEAD-APPOINTED @INSPECTION-FIRM
+/models/EE/         @TASK-TEAM-EE @LEAD-APPOINTED @INSPECTION-FIRM
+/models/MK/         @TASK-TEAM-MK @LEAD-APPOINTED @INSPECTION-FIRM
+/models/HR/         @TASK-TEAM-HR @LEAD-APPOINTED @INSPECTION-FIRM
+/models/AL/         @TASK-TEAM-AL @LEAD-APPOINTED @INSPECTION-FIRM
+/models/PY/         @TASK-TEAM-PY @LEAD-APPOINTED @INSPECTION-FIRM
+/models/ZE/         @TASK-TEAM-ZE @LEAD-APPOINTED @INSPECTION-FIRM
+/models/YN/         @TASK-TEAM-YN @LEAD-APPOINTED @INSPECTION-FIRM
+/models/GS/         @TASK-TEAM-GS @LEAD-APPOINTED @INSPECTION-FIRM
+/models/AK/         @TASK-TEAM-AK @LEAD-APPOINTED @INSPECTION-FIRM

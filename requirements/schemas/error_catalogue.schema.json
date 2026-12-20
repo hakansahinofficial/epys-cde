@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One row of error_catalogue.csv",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["error_id","discipline","annex9_item","description","injection_method","expected_detector"],
+  "properties": {
+    "error_id": {"type": "string", "pattern": "^E-(MM|IM|ST|EE|MK|HR|AL|PY|ZE|YN|GS|AK)-[0-9]{3}$"},
+    "discipline": {"enum": ["MM","IM","ST","EE","MK","HR","AL","PY","ZE","YN","GS","AK"]},
+    "annex9_item": {"type": "string"},
+    "description": {"type": "string", "minLength": 1},
+    "injection_method": {"type": "string", "pattern": "^(delete_property|set_property|set_attribute|shift_storey|duplicate_guid)(\\|[a-z_]+=[^|]+)*$"},
+    "expected_detector": {"type": "string", "pattern": "^(IDS:[A-Z]+-[0-9]{3}|script:(schema|project_attributes|georeferencing|storeys|duplicate_guid)|manual)$"}
+  }
+}

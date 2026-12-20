@@ -1,0 +1,6 @@
+error_id,discipline,annex9_item,description,injection_method,expected_detector
+E-MM-001,MM,A9.1-02,Fire rating missing on 20% of doors,delete_property|entity=IfcDoor|pset=Pset_DoorCommon|property=FireRating|share=0.2,IDS:MM-001
+E-MM-002,MM,A9.1-01,Project number differs from the other models,set_attribute|entity=IfcProject|attribute=Name|value=WRONG-PROJECT,script:project_attributes
+E-MM-003,MM,A9.2-01,Model uses another map zone,set_property|entity=IfcSite|pset=ProjectGlobalPositioning|property=CRSMapZone|value=TM33,script:georeferencing
+E-MM-004,MM,A9.1-03,One storey is 250 mm too high,shift_storey|delta_m=0.25,script:storeys
+E-MM-005,MM,,Two doors share one GlobalId,duplicate_guid|entity=IfcDoor,script:duplicate_guid

@@ -1,0 +1,6 @@
+item_id,milestone,produced_by,checked_by,accepted_by
+ALL-001,M1-permit,lead_appointed_party,building_inspection_firm,local_authority
+MM-001,M1-permit,task_team_MM,building_inspection_firm,local_authority
+MM-001,M2-asbuilt,task_team_MM,building_inspection_firm,local_authority
+MM-003,M4-handover,task_team_MM,lead_appointed_party,building_owner
+A9.1-04,M1-permit,task_team_MM,building_inspection_firm,local_authority

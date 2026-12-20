@@ -1,0 +1,8 @@
+# IFC models are stored with Git LFS, everything else as normal text
+*.ifc filter=lfs diff=lfs merge=lfs -text
+*.csv  text eol=lf
+*.json text eol=lf
+*.ids  text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf

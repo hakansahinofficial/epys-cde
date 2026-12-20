@@ -1,0 +1,6 @@
+req_id,information_item,ifc_entity,predefined_type,pset,property,data_type,discipline,stages,required,source_type,source_ref,notes
+ALL-001,Project number,IfcProject,,,Name,IFCLABEL,ALL,permit|asbuilt|occupancy|handover,yes,regulation,TO CONFIRM: e-PYS article no.,"Empty pset = IFC attribute, not a property"
+ALL-002,Map zone of the coordinate system,IfcSite,,ProjectGlobalPositioning,CRSMapZone,IFCTEXT,ALL,permit|asbuilt|occupancy|handover,yes,regulation,TO CONFIRM: e-PYS article no.,User-defined property set exported from Revit
+MM-001,Door fire rating,IfcDoor,,Pset_DoorCommon,FireRating,IFCLABEL,MM,permit|asbuilt|occupancy|handover,yes,standard,IFC 4.3 Pset_DoorCommon,
+MM-002,Net floor area of spaces,IfcSpace,,Qto_SpaceBaseQuantities,NetFloorArea,IFCAREAMEASURE,MM,permit|asbuilt,yes,standard,IFC 4.3 Qto_SpaceBaseQuantities,Quantity set
+MM-003,Acoustic rating of partitions,IfcWall,PARTITIONING,Pset_WallCommon,AcousticRating,IFCLABEL,MM,occupancy|handover,no,stakeholder,TO CONFIRM: building owner,"required = no: absence passes, a wrong data type fails"

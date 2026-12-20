@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One row of responsibility_matrix.csv",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["item_id","milestone","produced_by","checked_by","accepted_by"],
+  "properties": {
+    "item_id": {"type": "string", "minLength": 1},
+    "milestone": {"enum": ["M1-permit","M2-asbuilt","M3-occupancy","M4-handover"]},
+    "produced_by": {"pattern": "^(task_team_(MM|IM|ST|EE|MK|HR|AL|PY|ZE|YN|GS|AK)|lead_appointed_party|building_inspection_firm|local_authority|building_owner|building_manager)$"},
+    "checked_by": {"pattern": "^(task_team_(MM|IM|ST|EE|MK|HR|AL|PY|ZE|YN|GS|AK)|lead_appointed_party|building_inspection_firm|local_authority|building_owner|building_manager)$"},
+    "accepted_by": {"pattern": "^(task_team_(MM|IM|ST|EE|MK|HR|AL|PY|ZE|YN|GS|AK)|lead_appointed_party|building_inspection_firm|local_authority|building_owner|building_manager)$"}
+  }
+}

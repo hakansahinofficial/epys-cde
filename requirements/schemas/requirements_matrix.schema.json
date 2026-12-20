@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One row of requirements_matrix.csv",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["req_id","information_item","ifc_entity","predefined_type","pset","property","data_type","discipline","stages","required","source_type","source_ref","notes"],
+  "properties": {
+    "req_id": {"type": "string", "pattern": "^(ALL|MM|IM|ST|EE|MK|HR|AL|PY|ZE|YN|GS|AK)-[0-9]{3}$"},
+    "information_item": {"type": "string", "minLength": 1},
+    "ifc_entity": {"type": "string", "pattern": "^Ifc[A-Za-z0-9]+$"},
+    "predefined_type": {"type": "string", "pattern": "^[A-Z0-9_]*$"},
+    "pset": {"type": "string"},
+    "property": {"type": "string"},
+    "data_type": {"type": "string", "pattern": "^(IFC[A-Z0-9]+)?$"},
+    "discipline": {"enum": ["ALL","MM","IM","ST","EE","MK","HR","AL","PY","ZE","YN","GS","AK"]},
+    "stages": {"type": "string", "pattern": "^(permit|asbuilt|occupancy|handover)(\\|(permit|asbuilt|occupancy|handover))*$"},
+    "required": {"enum": ["yes","no"]},
+    "source_type": {"enum": ["regulation","standard","stakeholder"]},
+    "source_ref": {"type": "string", "minLength": 1},
+    "notes": {"type": "string"}
+  }
+}

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+  <info>
+    <title>ZE Geotechnical - M1-permit</title>
+    <description>Generated from requirements_matrix.csv. Do not edit by hand.</description>
+    <purpose>e-PYS information requirements</purpose>
+    <milestone>M1-permit</milestone>
+  </info>
+  <specifications>
+    <specification name="ALL-001 Project number" ifcVersion="IFC4X3_ADD2" identifier="ALL-001" description="Source (regulation): TO CONFIRM: e-PYS article no.">
+      <applicability minOccurs="1" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCPROJECT</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <attribute cardinality="required">
+          <name>
+            <simpleValue>Name</simpleValue>
+          </name>
+        </attribute>
+      </requirements>
+    </specification>
+    <specification name="ALL-002 Map zone of the coordinate system" ifcVersion="IFC4X3_ADD2" identifier="ALL-002" description="Source (regulation): TO CONFIRM: e-PYS article no.">
+      <applicability minOccurs="1" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCSITE</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property dataType="IFCTEXT" cardinality="required">
+          <propertySet>
+            <simpleValue>ProjectGlobalPositioning</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>CRSMapZone</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+  </specifications>
+</ids>

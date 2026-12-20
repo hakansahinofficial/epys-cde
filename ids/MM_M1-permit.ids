@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+  <info>
+    <title>MM Architecture - M1-permit</title>
+    <description>Generated from requirements_matrix.csv. Do not edit by hand.</description>
+    <purpose>e-PYS information requirements</purpose>
+    <milestone>M1-permit</milestone>
+  </info>
+  <specifications>
+    <specification name="ALL-001 Project number" ifcVersion="IFC4X3_ADD2" identifier="ALL-001" description="Source (regulation): TO CONFIRM: e-PYS article no.">
+      <applicability minOccurs="1" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCPROJECT</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <attribute cardinality="required">
+          <name>
+            <simpleValue>Name</simpleValue>
+          </name>
+        </attribute>
+      </requirements>
+    </specification>
+    <specification name="ALL-002 Map zone of the coordinate system" ifcVersion="IFC4X3_ADD2" identifier="ALL-002" description="Source (regulation): TO CONFIRM: e-PYS article no.">
+      <applicability minOccurs="1" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCSITE</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property dataType="IFCTEXT" cardinality="required">
+          <propertySet>
+            <simpleValue>ProjectGlobalPositioning</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>CRSMapZone</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="MM-001 Door fire rating" ifcVersion="IFC4X3_ADD2" identifier="MM-001" description="Source (standard): IFC 4.3 Pset_DoorCommon">
+      <applicability minOccurs="1" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCDOOR</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property dataType="IFCLABEL" cardinality="required">
+          <propertySet>
+            <simpleValue>Pset_DoorCommon</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>FireRating</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="MM-002 Net floor area of spaces" ifcVersion="IFC4X3_ADD2" identifier="MM-002" description="Source (standard): IFC 4.3 Qto_SpaceBaseQuantities">
+      <applicability minOccurs="1" maxOccurs="unbounded">
+        <entity>
+          <name>
+            <simpleValue>IFCSPACE</simpleValue>
+          </name>
+        </entity>
+      </applicability>
+      <requirements>
+        <property dataType="IFCAREAMEASURE" cardinality="required">
+          <propertySet>
+            <simpleValue>Qto_SpaceBaseQuantities</simpleValue>
+          </propertySet>
+          <baseName>
+            <simpleValue>NetFloorArea</simpleValue>
+          </baseName>
+        </property>
+      </requirements>
+    </specification>
+  </specifications>
+</ids>

@@ -1,0 +1,22 @@
+# Revit files and backups never enter the CDE (only IFC does)
+*.rvt
+*.rfa
+*.rte
+*_backup/
+*.bak
+*~
+
+# Credentials
+.env
+*.pem
+*.key
+
+# Generated locally; CI uploads reports as artifacts
+reports/*
+!reports/.gitkeep
+seeded/
+
+# Python
+.venv/
+venv/
+__pycache__/

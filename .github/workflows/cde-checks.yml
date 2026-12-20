@@ -1,0 +1,83 @@
+# Runs on pull requests that touch models or requirements.
+# It reports; it does not block merging until branch protection requires it.
+name: CDE checks
+
+on:
+  pull_request:
+    paths:
+      - "models/**"
+      - "requirements/**"
+
+permissions:
+  contents: read
+  pull-requests: write # summary comment
+
+concurrency: # a new push replaces a check that is still running
+  group: cde-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+env:
+  MILESTONE: M1-permit # change when the project moves to M2-asbuilt, M3-occupancy, M4-handover
+  PYTHONUTF8: "1"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      # Every LFS download counts towards the monthly bandwidth, so unchanged models come from the cache
+      - name: List LFS files
+        run: git lfs ls-files --long | sort > .git/lfs-files.txt
+      - uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.git/lfs-files.txt') }}
+          restore-keys: lfs-
+      - name: Download IFC models
+        run: git lfs pull
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Validate the matrix
+        run: python scripts/validate_matrix.py
+      - name: Generate IDS
+        run: python scripts/generate_ids.py
+      - name: Check the models
+        id: checks
+        run: |
+          code=0
+          python scripts/run_checks.py --milestone "$MILESTONE" || code=$?
+          # 2 = no models yet, which is fine for a pull request on requirements only
+          if [ "$code" -eq 2 ]; then code=0; fi
+          exit "$code"
+
+      - name: Upload reports
+        if: ${{ !cancelled() && steps.checks.outcome != 'skipped' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: cde-reports-${{ env.MILESTONE }}
+          path: |
+            reports/
+            ids/
+
+      - name: Comment on the pull request
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          summary="reports/$MILESTONE/summary.md"
+          if [ -f "$summary" ]; then
+            cp "$summary" comment.md
+          else
+            echo "### CDE checks stopped before the models were checked" > comment.md
+          fi
+          printf '\n[Full log and reports](%s)\n' "$RUN_URL" >> comment.md
+          gh pr comment "$PR" --body-file comment.md --edit-last --create-if-none

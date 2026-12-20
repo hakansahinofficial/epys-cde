@@ -1,0 +1,6 @@
+item_id,table,description,check_type
+A9.1-01,9.1,EXAMPLE (replace with Annex 9 text): project information is the same in every model,script
+A9.1-02,9.1,EXAMPLE (replace with Annex 9 text): doors carry a fire rating,IDS
+A9.1-03,9.1,EXAMPLE (replace with Annex 9 text): storey names and elevations are consistent,script
+A9.1-04,9.1,EXAMPLE (replace with Annex 9 text): escape routes are reviewed visually,manual
+A9.2-01,9.2,EXAMPLE (replace with Annex 9 text): discipline models share one coordinate system,script
