@@ -2,19 +2,30 @@
 
 ```mermaid
 flowchart LR
-    A[Export IFC 4.3 from Revit] --> B["wip/MM, wip/ST, ...<br>Work in progress"]
-    B -- "pull request + automated checks" --> C["shared<br>Shared"]
+    A[Export IFC 4.3 from Revit] --> B["permit/wip/MM, permit/wip/ST, ...<br>Work in progress"]
+    B -- "pull request + automated checks" --> C["permit/shared<br>Shared"]
     C -- "pull request + approvals" --> D["main<br>Published"]
     D -- "tag and release" --> E["M1-permit, M2-asbuilt,<br>M3-occupancy, M4-handover<br>Archive"]
 ```
 
+## Branches
+
+Each stage has its own work and sharing branches. Published information of all stages is in `main`.
+
+| Stage | Work in progress | Shared | Published |
+|---|---|---|---|
+| Permit | `permit/wip/<CODE>` | `permit/shared` | `main` |
+| Permit occupancy | `permit-occupancy/wip/<CODE>` | `permit-occupancy/shared` | `main` |
+| Operations | `operations/wip/<CODE>` | `operations/shared` | `main` |
+
+The stages follow each other. The steps below show the permit stage; the others work the same way.
+
 ## 1. Work in progress
 
-Each discipline works on its own branch, created from `shared`:
+Each discipline works on its own branch:
 
 ```
-git switch shared
-git switch -c wip/MM
+git switch permit/wip/MM
 ```
 
 Copy the IFC export into `permit/MM/`. Keep the same file name for every export: Git stores
@@ -31,13 +42,13 @@ Commit the `.summary.json` file together with the IFC file. It is the readable p
 
 ## 2. Shared
 
-Open a pull request from `wip/MM` to `shared`. GitHub validates the matrix, regenerates the
+Open a pull request from `permit/wip/MM` to `permit/shared`. GitHub validates the matrix, regenerates the
 IDS, checks all models together and writes a comment with pass/fail per discipline. Full
 reports (JSON, HTML, BCF) are attached to the run. The BCF files can be opened in a BCF viewer.
 
 ## 3. Published
 
-When `shared` is ready for a milestone, open a pull request from `shared` to `main`. The roles in
+When `permit/shared` is ready for a milestone, open a pull request from `permit/shared` to `main`. The roles in
 `responsibility_matrix.csv` check and accept it.
 
 ## 4. Milestones
@@ -52,8 +63,24 @@ When `shared` is ready for a milestone, open a pull request from `shared` to `ma
 `run_checks.py` reads the folder that belongs to the chosen milestone.
 
 After the merge, tag `main` and create a GitHub release. Attach the reports of that check to the
-release, because workflow artifacts are deleted after a retention period. Then change
-`MILESTONE` in `.github/workflows/cde-checks.yml` to the next milestone.
+release, because workflow artifacts are deleted after a retention period.
+
+## 5. Starting the next stage
+
+When the permit is published and tagged, the occupancy stage starts from the last permit models.
+First bring `permit-occupancy/shared` up to date, then each discipline branch:
+
+```
+git switch permit-occupancy/shared
+git merge main
+git switch permit-occupancy/wip/MM
+git merge permit-occupancy/shared
+```
+
+Copy the IFC file from `permit/MM/` to `permit-occupancy/MM/` and continue there. The permit
+models stay as they were approved. Operations starts from `permit-occupancy/` in the same way.
+
+The workflow chooses the milestone from the name of the source branch.
 
 ## What is checked
 
