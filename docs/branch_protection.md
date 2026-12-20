@@ -11,7 +11,7 @@ once the pilot workflow has been tried with a few pull requests.
 - **Accounts:** you cannot approve your own pull request. To demonstrate real approvals, the
   roles need at least two GitHub accounts. `@org/team` owners work only in an organization.
 
-## `shared` (ISO 19650: Shared)
+## `permit/shared`, `permit-occupancy/shared`, `operations/shared` (ISO 19650: Shared)
 
 | Setting | Value | Why |
 |---|---|---|
