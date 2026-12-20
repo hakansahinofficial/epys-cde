@@ -17,13 +17,13 @@ git switch shared
 git switch -c wip/MM
 ```
 
-Copy the IFC export into `models/MM/`. Keep the same file name for every export: Git stores
+Copy the IFC export into `permit/MM/`. Keep the same file name for every export: Git stores
 the versions, so a revision number in the name would hide the history. Then:
 
 ```
 python scripts/summarize_ifc.py
 python scripts/run_checks.py --milestone M1-permit
-git add models/MM
+git add permit/MM
 git commit -m "MM: export for permit"
 ```
 
@@ -42,12 +42,14 @@ When `shared` is ready for a milestone, open a pull request from `shared` to `ma
 
 ## 4. Milestones
 
-| Tag | Stage in the matrix | Meaning |
-|---|---|---|
-| `M1-permit` | permit | Building permit application |
-| `M2-asbuilt` | asbuilt | As-built information |
-| `M3-occupancy` | occupancy | Occupancy permit |
-| `M4-handover` | handover | Handover to the building manager |
+| Tag | Stage in the matrix | Folder | Meaning |
+|---|---|---|---|
+| `M1-permit` | permit | `permit/` | Building permit application |
+| `M2-asbuilt` | asbuilt | `permit-occupancy/` | As-built information |
+| `M3-occupancy` | occupancy | `permit-occupancy/` | Occupancy permit |
+| `M4-handover` | handover | `operations/` | Handover to the building manager |
+
+`run_checks.py` reads the folder that belongs to the chosen milestone.
 
 After the merge, tag `main` and create a GitHub release. Attach the reports of that check to the
 release, because workflow artifacts are deleted after a retention period. Then change
