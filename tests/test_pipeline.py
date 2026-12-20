@@ -102,6 +102,15 @@ class Pipeline(unittest.TestCase):
                     self.assertEqual(found, {a["GlobalId"] for a in error["affected"]})
                     self.assertTrue((folder / "MM.bcf").exists())
 
+    def test_missing_globalid_is_not_reported_as_duplicate(self):
+        import ifcopenshell
+        path = self.dir / "no_guid" / "MM" / "MM_test.ifc"
+        path.parent.mkdir(parents=True)
+        guid = ifcopenshell.open(str(self.models / "MM/MM_test.ifc")).by_type("IfcDoorType")[0].GlobalId
+        path.write_text((self.models / "MM/MM_test.ifc").read_text(encoding="utf-8").replace(f"'{guid}'", "$"), encoding="utf-8")
+        _, summary, _ = self.check("no_guid_report", "--overlay", self.dir / "no_guid")
+        self.assertEqual([e["check"] for e in summary["errors"]], ["missing_guid"])
+
     def test_seeding_is_reproducible_and_keeps_originals(self):
         again = self.dir / "seeded2"
         run("scripts/seed_errors.py", "--models", self.models, "--out", again)

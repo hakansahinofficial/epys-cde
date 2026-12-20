@@ -59,6 +59,7 @@ release, because workflow artifacts are deleted after a retention period. Then c
 |---|---|---|
 | IDS requirements | error | Generated from `requirements_matrix.csv` |
 | `schema` | error | The file is IFC4X3_ADD2 |
+| `missing_guid` | error | An object has no GlobalId, which IFC requires |
 | `duplicate_guid` | error | A GlobalId is used twice in a model, or by objects in two models |
 | `project_attributes` | error | IfcProject attributes are the same in all models |
 | `georeferencing` | error | Site latitude, longitude, elevation, origin, north and map system are the same |

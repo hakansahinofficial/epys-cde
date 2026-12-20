@@ -1,6 +1,6 @@
 """Check every model against its IDS file and against the other models.
 
-Per model:    IDS requirements, IFC schema, repeated GlobalIds
+Per model:    IDS requirements, IFC schema, missing and repeated GlobalIds
 Cross-model:  same IfcProject attributes, same georeferencing, same storey names and
               elevations, no object GlobalId used in two models
 Lengths are converted to metres first, because models may use different units.
@@ -88,8 +88,10 @@ def own_checks(model, label):
     for e in model.by_type("IfcRoot"):
         by_guid[e.GlobalId].append(e)
     for guid, entities in by_guid.items():
-        if len(entities) > 1:
-            classes = ", ".join(f"{n} {c}" for c, n in Counter(e.is_a() for e in entities).items())
+        classes = ", ".join(f"{n} {c}" for c, n in Counter(e.is_a() for e in entities).items())
+        if not guid:  # GlobalId is mandatory in IFC
+            issues.append(issue("missing_guid", "error", [label], f"{len(entities)} object(s) have no GlobalId: {classes}"))
+        elif len(entities) > 1:
             issues.append(issue("duplicate_guid", "error", [label], f"GlobalId used {len(entities)} times: {classes}", [guid]))
     return issues
 
