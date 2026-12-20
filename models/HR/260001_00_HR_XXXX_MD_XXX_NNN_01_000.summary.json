@@ -1,0 +1,2093 @@
+{
+ "file": "260001_00_HR_XXXX_MD_XXX_NNN_01_000.ifc",
+ "schema": "IFC4X3_ADD2",
+ "object_count": 102,
+ "objects": [
+  {
+   "GlobalId": "0JOR2kPvscM4jKPE$DeP69",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "HR-AKS-AKS_SISTEMI_01",
+   "storey": "HR-BNK-B01",
+   "psets": {}
+  },
+  {
+   "GlobalId": "15Z0v90RiHrPC20026FoKR",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "HR-BNK-K00",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 0.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1156.96
+    }
+   }
+  },
+  {
+   "GlobalId": "2Tmd3BkRLHHZKH82OSXE3f",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "HR-ACL-K00_ARAZI_001_A01",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "HR-ARAZİ YÜZEYİ"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "HR-ARAZİ YÜZEYİ"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 49600.0,
+     "Width": 42617.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3CqszCEOmuXRkEMIzcn52s",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "HR-AKS-AKS_SISTEMI_02",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3Zu5Bv0LOHrPC10026FoQQ",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "HR-BNK-B01",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": -3500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1769.7
+    }
+   }
+  },
+  {
+   "GlobalId": "3goC3N1OX4ZGde71Xn3iv7",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "HR-ACL-K00_BOC_001_A01",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "HR-BİNA OTURUM ÇİZGİSİ"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "HR-BİNA OTURUM ÇİZGİSİ"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 49600.0,
+     "Width": 42617.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCb0",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPARSELKOSENOKTASIBETON_001",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-PARSEL KÖŞE NOKTASI (BETON KAZIK)"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-PARSEL KÖŞE NOKTASI (BETON KAZIK)"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCb1",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Parsel sınırı",
+   "Name": "HR-COG-K00_HRPARSELSINIRI_002",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCb2",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPARSELKOSENOKTASIBETON_002",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-PARSEL KÖŞE NOKTASI (BETON KAZIK)"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-PARSEL KÖŞE NOKTASI (BETON KAZIK)"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCb3",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Parsel sınırı",
+   "Name": "HR-COG-K00_HRPARSELSINIRI_003",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCb7",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Parsel sınırı",
+   "Name": "HR-COG-K00_HRPARSELSINIRI_001",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCb8",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRROPERNOKTASIRS_002",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-RÖPER NOKTASI (RS)"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-RÖPER NOKTASI (RS)"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 20.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 5.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCb9",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRROPERNOKTASIRS_003",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-RÖPER NOKTASI (RS)"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-RÖPER NOKTASI (RS)"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 20.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 5.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbA",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPOLIGONNOKTASI_001",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 20.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 20.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbB",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPOLIGONNOKTASI_002",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 20.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 20.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbC",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPARSELKOSENOKTASIBETON_003",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-PARSEL KÖŞE NOKTASI (BETON KAZIK)"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-PARSEL KÖŞE NOKTASI (BETON KAZIK)"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbD",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Parsel sınırı",
+   "Name": "HR-COG-K00_HRPARSELSINIRI_004",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbE",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPARSELKOSENOKTASIBETON_004",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-PARSEL KÖŞE NOKTASI (BETON KAZIK)"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-PARSEL KÖŞE NOKTASI (BETON KAZIK)"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbF",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRROPERNOKTASIRS_001",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-RÖPER NOKTASI (RS)"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-RÖPER NOKTASI (RS)"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 20.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 5.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbG",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_001",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbH",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_002",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbI",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_003",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbJ",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_004",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbK",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPOLIGONNOKTASI_003",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 20.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 20.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbL",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPOLIGONNOKTASI_004",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 20.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 20.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbM",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPOLIGONNOKTASI_005",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 20.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 20.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbN",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRPOLIGONNOKTASI_006",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-POLİGON NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 20.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 20.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbO",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_009",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbP",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_010",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbQ",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_011",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbR",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_012",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbS",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_005",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbT",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_006",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbU",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_007",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbV",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_008",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCb_",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Bina oturum çizgisi",
+   "Name": "HR-COG-K00_BOC_001",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbi",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "TERRAIN",
+   "Name": "HR-COG-K00_ARAZI_001",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCbt",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Bina oturum alanı",
+   "Name": "HR-COG-K00_HRBINAOTURUMALANI_001",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc$",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_010",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc0",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_019",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc1",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_020",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc2",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_021",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc3",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_022",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc4",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_015",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc5",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_016",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc6",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_017",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc7",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_018",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc8",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_027",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc9",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_028",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcA",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_029",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcB",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_030",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcC",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_023",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcD",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_024",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcE",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_025",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcF",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_026",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcK",
+   "class": "IfcSign",
+   "PredefinedType": "PICTORAL",
+   "Name": "HR-TBL-K00_KZY_001",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-KUZEY OKU"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-KUZEY OKU"
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcN",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Aks çizgisi",
+   "Name": "HR-COG-K00_HRAKSUZANTISI_001",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcU",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Aks çizgisi",
+   "Name": "HR-COG-K00_HRAKSUZANTISI_002",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcW",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_017",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcX",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_018",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcY",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_019",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcZ",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_020",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCc_",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_009",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCca",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_013",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcb",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_014",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcc",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_015",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcd",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_016",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCce",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_025",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcf",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_026",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcg",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_027",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCch",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_028",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCci",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_021",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcj",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_022",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCck",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_023",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcl",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_024",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcm",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_003",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcn",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_004",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCco",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_005",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcp",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_006",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcq",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_029",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcr",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRAKSAPLIKASYONKAZIGI_030",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-AKS APLİKASYON KAZIĞI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 10.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 10.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcs",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_001",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCct",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_002",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcu",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_011",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcv",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_012",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcw",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_013",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcx",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_014",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcy",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_007",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCcz",
+   "class": "IfcSign",
+   "PredefinedType": "MARKER",
+   "Name": "HR-TBL-K00_HRARAZIKOTNOKTASI_008",
+   "storey": "HR-BNK-K00",
+   "psets": {
+    "Pset_ElementComponentCommon": {
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_SignCommon": {
+     "IsExternal": true,
+     "Reference": "HR-ARAZİ KOT NOKTASI"
+    },
+    "Pset_Uncertainty": {
+     "HorizontalUncertainty": 50.0,
+     "UncertaintyBasis": [
+      "MEASUREMENT"
+     ],
+     "VerticalUncertainty": 50.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCdb",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Aks çizgisi",
+   "Name": "HR-COG-K00_HRAKSUZANTISI_003",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvCdi",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "Aks çizgisi",
+   "Name": "HR-COG-K00_HRAKSUZANTISI_004",
+   "storey": "HR-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvDR8",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "HR-BNK-K02",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 7000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 927.69
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvDR9",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "HR-BNK-K03",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 10500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1013.99
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvDRA",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "HR-BNK-K04",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 14000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1304.22
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvDRB",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "HR-BNK-K05",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 17500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1270.44
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvDRF",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "HR-BNK-K01",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 3500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 784.52
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvDRK",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "HR-BNK-K06",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 21000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1304.22
+    }
+   }
+  },
+  {
+   "GlobalId": "3yYIl5GrjDqxkoijxxvDRL",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "HR-BNK-K07",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 24500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 0.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3z4US4E$52KORaiMkiT8kW",
+   "class": "IfcBuilding",
+   "PredefinedType": null,
+   "Name": "HR-BNA-00_PIXELS_REFUSE_ORDER",
+   "storey": null,
+   "psets": {
+    "Pset_Address": {
+     "AddressLines": [
+      "Abide-i Hürriyet mevkii, Şişli Mah."
+     ],
+     "PostalBox": "BELİRLENECEK",
+     "Region": "Şişli",
+     "Town": "İstanbul"
+    },
+    "Pset_BuildingCommon": {
+     "BuildingID": "260001-00",
+     "ConstructionMethod": "Yeni inşaat",
+     "FireProtectionClass": "Yüksek bina (BYKHY, yapı yüksekliği > 21.50 m)",
+     "GrossPlannedArea": 10360.58,
+     "IsLandmarked": "UNKNOWN",
+     "IsPermanentID": false,
+     "NetPlannedArea": 9531.73,
+     "NumberOfStoreys": 3,
+     "OccupancyType": "Karma kullanım (ofis, konut, ticari, otopark)",
+     "Reference": "Project Information"
+    },
+    "Qto_BuildingBaseQuantities": {
+     "EavesHeight": 24500.0,
+     "FootPrintArea": 852.74,
+     "GrossFloorArea": 10360.58,
+     "Height": 24500.0,
+     "NetFloorArea": 9531.73
+    },
+    "TREpys_EmsalOzellikSeti": {
+     "EmsalArtirim": 0.0,
+     "EmsalDahil": 8436.99,
+     "EmsalHaric": 1923.59
+    }
+   }
+  },
+  {
+   "GlobalId": "3z4US4E$52KORaiMkiT8kX",
+   "class": "IfcProject",
+   "PredefinedType": "Bina projesi",
+   "Name": "260001",
+   "storey": null,
+   "psets": {}
+  },
+  {
+   "GlobalId": "3z4US4E$52KORaiMkiT8kZ",
+   "class": "IfcSite",
+   "PredefinedType": "Yapı parseli",
+   "Name": "HR-SAH-260001_PARSEL",
+   "storey": null,
+   "psets": {
+    "ProjectGlobalPositioning": {
+     "CRSMapProjection": "Transverse Mercator (Gauss-Krüger 3°)",
+     "CRSMapZone": "TM30 (DOM 30°)",
+     "CRSVerticalDatum": "TUDKA99"
+    },
+    "Pset_Address": {
+     "AddressLines": [
+      "Abide-i Hürriyet mevkii, Şişli Mah."
+     ],
+     "PostalBox": "BELİRLENECEK",
+     "Region": "Şişli",
+     "Town": "İstanbul"
+    },
+    "Pset_LandRegistration": {
+     "LandID": "1039/24",
+     "LandTitleID": "BELİRLENECEK"
+    },
+    "Pset_SiteCommon": {
+     "FloorAreaRatio": 1.39,
+     "Reference": "Project Information",
+     "SiteCoverageRatio": 0.348,
+     "TotalArea": 6070.88
+    },
+    "TREpys_ParselOzellikSeti": {
+     "CekmeArka": 15.0,
+     "CekmeOn": 8.0,
+     "CekmeYan": 20.0,
+     "KAKS": 1.39,
+     "TAKS": 0.348
+    }
+   }
+  },
+  {
+   "GlobalId": "3zdxEwdP3_rZWHUHXD9xr3",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "HR-AKS-AKS_SISTEMI_03",
+   "storey": "HR-BNK-K01",
+   "psets": {}
+  }
+ ]
+}
