@@ -21,6 +21,14 @@ MILESTONES = {
     "M4-handover": "handover",
 }
 
+# Git tag of the milestone -> folder that holds its models
+FOLDERS = {
+    "M1-permit": "permit",
+    "M2-asbuilt": "permit-occupancy",
+    "M3-occupancy": "permit-occupancy",
+    "M4-handover": "operations",
+}
+
 
 def use_utf8_output():
     """Print Turkish characters correctly on Windows consoles and in CI."""
@@ -46,7 +54,7 @@ def write_json(path, data):
 
 
 def find_models(models_dir, overlay=None):
-    """Return [(label, code, path)] for models/<CODE>/*.ifc.
+    """Return [(label, code, path)] for <models_dir>/<CODE>/*.ifc.
 
     overlay: optional second folder of the same shape. Disciplines found there
     replace those in models_dir (used to check a seeded model with the others).
