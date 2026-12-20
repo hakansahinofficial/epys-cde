@@ -14,7 +14,7 @@ Three tables drive it:
 | ISO 19650 concept | Here | In plain language |
 |---|---|---|
 | Information requirements | `requirements/`, `ids/` | The questions every model must answer, for people (CSV) and for software (IDS) |
-| Information container | an IFC file in `permit/<CODE>/` (later `permit-occupancy/`, `operations/`) | One discipline, one model |
+| Information container | an IFC file in `permit/<CODE>/04_BIM Models/` (later `permit-occupancy/`, `operations/`) | One discipline, one model |
 | Work in progress | branches `permit/wip/MM`, `permit/wip/ST`, ... | A team's own desk |
 | Shared | branch `permit/shared` | Checked by software, usable by the other teams |
 | Published | branch `main` | Approved by people |
@@ -35,7 +35,7 @@ See [cde_workflow.md](cde_workflow.md) for the daily steps and
 |---|---|
 | `requirements/` | The CSV tables and their JSON Schemas |
 | `ids/` | Generated IDS 1.0 files, one per discipline per milestone. Do not edit |
-| `permit/<CODE>/` | IFC 4.3 files (Git LFS) and JSON summaries for the building permit (M1) |
+| `permit/<CODE>/` | 16 folders for the building permit (M1). `04_BIM Models` holds the IFC 4.3 file (Git LFS) and its JSON summary |
 | `permit-occupancy/<CODE>/` | The same for as-built and occupancy permit (M2, M3) |
 | `operations/<CODE>/` | The same for handover and operation (M4) |
 | `scripts/` | Python tools |
