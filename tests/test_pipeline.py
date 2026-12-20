@@ -57,6 +57,14 @@ class Pipeline(unittest.TestCase):
                 path.write_text(good.replace(old, new), encoding="utf-8")
                 self.assertEqual(run("scripts/validate_matrix.py", "--requirements", folder).returncode, 1)
 
+    def test_every_milestone_has_a_model_folder(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from common import DISCIPLINES, FOLDERS, MILESTONES
+        self.assertEqual(FOLDERS.keys(), MILESTONES.keys())
+        for folder in FOLDERS.values():
+            for code in DISCIPLINES:
+                self.assertTrue((ROOT / folder / code).is_dir(), f"{folder}/{code}")
+
     def test_semicolon_csv_from_turkish_excel(self):
         sys.path.insert(0, str(ROOT / "scripts"))
         from common import read_csv

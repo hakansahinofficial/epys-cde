@@ -125,7 +125,7 @@ def main():
     use_utf8_output()
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--catalogue", type=Path, default=ROOT / "requirements" / "error_catalogue.csv")
-    parser.add_argument("--models", type=Path, default=ROOT / "models")
+    parser.add_argument("--models", type=Path, default=ROOT / "permit")
     parser.add_argument("--out", type=Path, default=ROOT / "seeded")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--only", nargs="*", help="error_ids to seed; default: all")

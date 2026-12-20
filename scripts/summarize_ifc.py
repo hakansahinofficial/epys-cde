@@ -4,8 +4,8 @@ Each object has: GlobalId, IFC class, PredefinedType, Name, storey and property 
 values. Geometry is left out. Objects are sorted by GlobalId.
 
 Examples:
-  python scripts/summarize_ifc.py                      (all models, next to each IFC file)
-  python scripts/summarize_ifc.py models/MM/x.ifc --out reports/summaries
+  python scripts/summarize_ifc.py                      (all models in permit/, next to each IFC file)
+  python scripts/summarize_ifc.py permit/MM/x.ifc --out reports/summaries
 """
 import argparse
 import os
@@ -70,7 +70,7 @@ def main():
     use_utf8_output()
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("ifc", nargs="*", type=Path, help="IFC files; default: every file in --models")
-    parser.add_argument("--models", type=Path, default=ROOT / "models")
+    parser.add_argument("--models", type=Path, default=ROOT / "permit", help="permit, permit-occupancy or operations")
     parser.add_argument("--out", type=Path, help="output folder; default: next to each IFC file")
     parser.add_argument("--jobs", type=int, default=min(4, os.cpu_count() or 1), help="models processed in parallel")
     args = parser.parse_args()
