@@ -2,7 +2,7 @@
 
 They follow the pilot: basement + 7 storeys, the same project attributes, map zone and
 naming pattern. GlobalIds are derived from names, so the output is reproducible.
-These models are test data only and never belong in models/.
+These models are test data only and never belong in permit/.
 
 Example: python tests/make_test_models.py --out test_models
 """
