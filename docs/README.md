@@ -15,13 +15,16 @@ Three tables drive it:
 |---|---|---|
 | Information requirements | `requirements/`, `ids/` | The questions every model must answer, for people (CSV) and for software (IDS) |
 | Information container | an IFC file in `permit/<CODE>/` (later `permit-occupancy/`, `operations/`) | One discipline, one model |
-| Work in progress | branches `wip/MM`, `wip/ST`, ... | A team's own desk |
-| Shared | branch `shared` | Checked by software, usable by the other teams |
+| Work in progress | branches `permit/wip/MM`, `permit/wip/ST`, ... | A team's own desk |
+| Shared | branch `permit/shared` | Checked by software, usable by the other teams |
 | Published | branch `main` | Approved by people |
 | Archive | Git history and the tags `M1-permit` ... `M4-handover` | What was delivered, when and by whom |
-| Check, review, approve | pull request | Nobody changes `shared` or `main` without a visible request |
+| Check, review, approve | pull request | Nobody changes a `shared` branch or `main` without a visible request |
 | Responsibility matrix | `responsibility_matrix.csv`, CODEOWNERS | Who does what |
 | Status and revision | branch and commit | The place tells the status, the commit tells the revision |
+
+The stages `permit-occupancy` and `operations` have their own work and shared branches. The folder
+or branch prefix tells the stage, `wip`, `shared` or `main` tells the status.
 
 See [cde_workflow.md](cde_workflow.md) for the daily steps and
 [branch_protection.md](branch_protection.md) for settings that are not enabled yet.
