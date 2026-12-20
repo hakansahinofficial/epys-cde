@@ -20,7 +20,7 @@ once the pilot workflow has been tried with a few pull requests.
 | Require status checks to pass | `check` (workflow *CDE checks*) | Automated check before sharing |
 | Block force pushes, restrict deletions | on | Keeps the audit trail |
 
-The workflow runs only when `models/` or `requirements/` change. If the status check is
+The workflow runs only when a model folder or `requirements/` changes. If the status check is
 required, a pull request that changes only `docs/` would wait for it forever. Remove the
 `paths:` filter from the workflow when you make the check required.
 
