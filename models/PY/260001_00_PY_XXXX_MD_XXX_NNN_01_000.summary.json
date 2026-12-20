@@ -1,0 +1,3568 @@
+{
+ "file": "260001_00_PY_XXXX_MD_XXX_NNN_01_000.ifc",
+ "schema": "IFC4X3_ADD2",
+ "object_count": 337,
+ "objects": [
+  {
+   "GlobalId": "0JOR2kPvscM4jKPE$DeP69",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "PY-AKS-AKS_SISTEMI_01",
+   "storey": "PY-BNK-B01",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0cEMHUKzWEtEwbeddMJQ5z",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "PY-AKS-AKS_SISTEMI_03",
+   "storey": "PY-BNK-K01",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZH$9",
+   "class": "IfcPavement",
+   "PredefinedType": "RIGID",
+   "Name": "PY-ASF-K00_PYANDEZITKAPLAMA3cm_001",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_PavementCommon": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm",
+     "Status": [
+      "NEW"
+     ]
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZH$K",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CIM_001",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHm3",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_PYBITKILENDIRMESERIDIMAL_002",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHm8",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_PYBITKILENDIRMESERIDIMAL_001",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHmU",
+   "class": "IfcPavement",
+   "PredefinedType": "RIGID",
+   "Name": "PY-ASF-K00_PYANDEZITKAPLAMA3cm_002",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_PavementCommon": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm",
+     "Status": [
+      "NEW"
+     ]
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHmv",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CIM_002",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHn2",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_PYAVLUBITKITOPRAGI40cm_002",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHn7",
+   "class": "IfcWall",
+   "PredefinedType": "PARAPET",
+   "Name": "PY-DVR-K00_KSD_001",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_WallCommon": {
+     "ExtendToStructure": false,
+     "FireRating": "-",
+     "IsExternal": true,
+     "LoadBearing": false,
+     "Reference": "PY-BİTKİ KASASI DUVARI 15cm"
+    },
+    "Qto_WallBaseQuantities": {
+     "GrossFootprintArea": 0.495,
+     "GrossSideArea": 1.485,
+     "GrossVolume": 0.22275,
+     "Height": 450.0,
+     "Length": 3300.0,
+     "NetSideArea": 1.485,
+     "NetVolume": 0.22275,
+     "Width": 150.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHnB",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_PYAVLUBITKITOPRAGI40cm_001",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHnO",
+   "class": "IfcWall",
+   "PredefinedType": "PARAPET",
+   "Name": "PY-DVR-K00_KSD_002",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_WallCommon": {
+     "ExtendToStructure": false,
+     "FireRating": "-",
+     "IsExternal": true,
+     "LoadBearing": false,
+     "Reference": "PY-BİTKİ KASASI DUVARI 15cm"
+    },
+    "Qto_WallBaseQuantities": {
+     "GrossFootprintArea": 1.4625,
+     "GrossSideArea": 4.3875,
+     "GrossVolume": 0.658125,
+     "Height": 450.0,
+     "Length": 9750.0,
+     "NetSideArea": 4.3875,
+     "NetVolume": 0.658125,
+     "Width": 150.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHnP",
+   "class": "IfcWall",
+   "PredefinedType": "PARAPET",
+   "Name": "PY-DVR-K00_KSD_003",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_WallCommon": {
+     "ExtendToStructure": false,
+     "FireRating": "-",
+     "IsExternal": true,
+     "LoadBearing": false,
+     "Reference": "PY-BİTKİ KASASI DUVARI 15cm"
+    },
+    "Qto_WallBaseQuantities": {
+     "GrossFootprintArea": 0.4725,
+     "GrossSideArea": 1.4175,
+     "GrossVolume": 0.212625,
+     "Height": 450.0,
+     "Length": 3150.0,
+     "NetSideArea": 1.4175,
+     "NetVolume": 0.212625,
+     "Width": 150.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHnQ",
+   "class": "IfcWall",
+   "PredefinedType": "PARAPET",
+   "Name": "PY-DVR-K00_KSD_004",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_WallCommon": {
+     "ExtendToStructure": false,
+     "FireRating": "-",
+     "IsExternal": true,
+     "LoadBearing": false,
+     "Reference": "PY-BİTKİ KASASI DUVARI 15cm"
+    },
+    "Qto_WallBaseQuantities": {
+     "GrossFootprintArea": 1.44,
+     "GrossSideArea": 4.32,
+     "GrossVolume": 0.648,
+     "Height": 450.0,
+     "Length": 9600.0,
+     "NetSideArea": 4.32,
+     "NetVolume": 0.648,
+     "Width": 150.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHnR",
+   "class": "IfcWall",
+   "PredefinedType": "PARAPET",
+   "Name": "PY-DVR-K00_KSD_005",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_WallCommon": {
+     "ExtendToStructure": false,
+     "FireRating": "-",
+     "IsExternal": true,
+     "LoadBearing": false,
+     "Reference": "PY-BİTKİ KASASI DUVARI 15cm"
+    },
+    "Qto_WallBaseQuantities": {
+     "GrossFootprintArea": 0.495,
+     "GrossSideArea": 1.485,
+     "GrossVolume": 0.22275,
+     "Height": 450.0,
+     "Length": 3300.0,
+     "NetSideArea": 1.485,
+     "NetVolume": 0.22275,
+     "Width": 150.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHnS",
+   "class": "IfcWall",
+   "PredefinedType": "PARAPET",
+   "Name": "PY-DVR-K00_KSD_006",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_WallCommon": {
+     "ExtendToStructure": false,
+     "FireRating": "-",
+     "IsExternal": true,
+     "LoadBearing": false,
+     "Reference": "PY-BİTKİ KASASI DUVARI 15cm"
+    },
+    "Qto_WallBaseQuantities": {
+     "GrossFootprintArea": 1.4625,
+     "GrossSideArea": 4.3875,
+     "GrossVolume": 0.658125,
+     "Height": 450.0,
+     "Length": 9750.0,
+     "NetSideArea": 4.3875,
+     "NetVolume": 0.658125,
+     "Width": 150.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHnT",
+   "class": "IfcWall",
+   "PredefinedType": "PARAPET",
+   "Name": "PY-DVR-K00_KSD_007",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_WallCommon": {
+     "ExtendToStructure": false,
+     "FireRating": "-",
+     "IsExternal": true,
+     "LoadBearing": false,
+     "Reference": "PY-BİTKİ KASASI DUVARI 15cm"
+    },
+    "Qto_WallBaseQuantities": {
+     "GrossFootprintArea": 0.4725,
+     "GrossSideArea": 1.4175,
+     "GrossVolume": 0.212625,
+     "Height": 450.0,
+     "Length": 3150.0,
+     "NetSideArea": 1.4175,
+     "NetVolume": 0.212625,
+     "Width": 150.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHnU",
+   "class": "IfcWall",
+   "PredefinedType": "PARAPET",
+   "Name": "PY-DVR-K00_KSD_008",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_WallCommon": {
+     "ExtendToStructure": false,
+     "FireRating": "-",
+     "IsExternal": true,
+     "LoadBearing": false,
+     "Reference": "PY-BİTKİ KASASI DUVARI 15cm"
+    },
+    "Qto_WallBaseQuantities": {
+     "GrossFootprintArea": 1.44,
+     "GrossSideArea": 4.32,
+     "GrossVolume": 0.648,
+     "Height": 450.0,
+     "Length": 9600.0,
+     "NetSideArea": 4.32,
+     "NetVolume": 0.648,
+     "Width": 150.0
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo$",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_009",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo0",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_026",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo1",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_027",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo2",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_028",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo3",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_029",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo4",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_030",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo5",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_031",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo6",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_032",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo7",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_033",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo8",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_018",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo9",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_019",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoA",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_020",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoB",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_021",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoC",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_022",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoD",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_023",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoE",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_024",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoF",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_025",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoG",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_042",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoH",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_043",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoI",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_044",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoJ",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_045",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoK",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_046",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoL",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_047",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoM",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_048",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoN",
+   "class": "IfcFurniture",
+   "PredefinedType": "Ağaç dibi ızgarası",
+   "Name": "PY-MBL-K00_AIZ_001",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-AĞAÇ DİBİ IZGARASI 150x150"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoO",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_034",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoP",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_035",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoQ",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_036",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoR",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_037",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoS",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_038",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoT",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_039",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoU",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_040",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoV",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_041",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHo_",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_008",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHod",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_001",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHom",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_010",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHon",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_011",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoo",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_012",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHop",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_013",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoq",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_014",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHor",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_015",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHos",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_016",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHot",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_017",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHou",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_002",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHov",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_003",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHow",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_004",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHox",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_005",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoy",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_006",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHoz",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_007",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp$",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bisiklet parkı",
+   "Name": "PY-MBL-K00_BSK_006",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BİSİKLET PARK DEMİRİ"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp0",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_013",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp1",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_014",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp2",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_015",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp3",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_016",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp4",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_017",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp5",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_018",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp6",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_019",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp7",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_020",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp8",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_005",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp9",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_006",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpA",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_007",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpB",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_008",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpC",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_009",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpD",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_010",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpE",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_011",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpF",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_012",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpG",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_029",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpH",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_030",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpI",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_031",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpJ",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_032",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpK",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_033",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpL",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_034",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpM",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_035",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpN",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_036",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpO",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_021",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpP",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_022",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpQ",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_023",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpR",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_024",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpS",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_025",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpT",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_026",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpU",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_027",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpV",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_028",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpW",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_053",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpX",
+   "class": "IfcFurniture",
+   "PredefinedType": "Ağaç dibi ızgarası",
+   "Name": "PY-MBL-K00_AIZ_006",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-AĞAÇ DİBİ IZGARASI 150x150"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpY",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_001",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpZ",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_002",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHp_",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bisiklet parkı",
+   "Name": "PY-MBL-K00_BSK_005",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BİSİKLET PARK DEMİRİ"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpa",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_003",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpb",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_004",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpc",
+   "class": "IfcFurniture",
+   "PredefinedType": "Çöp kutusu",
+   "Name": "PY-MBL-K00_COP_001",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-ÇÖP KUTUSU 40 L"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpd",
+   "class": "IfcFurniture",
+   "PredefinedType": "Çöp kutusu",
+   "Name": "PY-MBL-K00_COP_002",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-ÇÖP KUTUSU 40 L"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpe",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_049",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpf",
+   "class": "IfcFurniture",
+   "PredefinedType": "Ağaç dibi ızgarası",
+   "Name": "PY-MBL-K00_AIZ_002",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-AĞAÇ DİBİ IZGARASI 150x150"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpg",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_050",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHph",
+   "class": "IfcFurniture",
+   "PredefinedType": "Ağaç dibi ızgarası",
+   "Name": "PY-MBL-K00_AIZ_003",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-AĞAÇ DİBİ IZGARASI 150x150"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpi",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_051",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpj",
+   "class": "IfcFurniture",
+   "PredefinedType": "Ağaç dibi ızgarası",
+   "Name": "PY-MBL-K00_AIZ_004",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-AĞAÇ DİBİ IZGARASI 150x150"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpk",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_052",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpl",
+   "class": "IfcFurniture",
+   "PredefinedType": "Ağaç dibi ızgarası",
+   "Name": "PY-MBL-K00_AIZ_005",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-AĞAÇ DİBİ IZGARASI 150x150"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpm",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_005",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpn",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_006",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpo",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_007",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpp",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_008",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpq",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_001",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpr",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_002",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHps",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_003",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpt",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_004",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpu",
+   "class": "IfcFurniture",
+   "PredefinedType": "Çöp kutusu",
+   "Name": "PY-MBL-K00_COP_003",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-ÇÖP KUTUSU 40 L"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpv",
+   "class": "IfcFurniture",
+   "PredefinedType": "Çöp kutusu",
+   "Name": "PY-MBL-K00_COP_004",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-ÇÖP KUTUSU 40 L"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpw",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bisiklet parkı",
+   "Name": "PY-MBL-K00_BSK_001",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BİSİKLET PARK DEMİRİ"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpx",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bisiklet parkı",
+   "Name": "PY-MBL-K00_BSK_002",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BİSİKLET PARK DEMİRİ"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpy",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bisiklet parkı",
+   "Name": "PY-MBL-K00_BSK_003",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BİSİKLET PARK DEMİRİ"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHpz",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bisiklet parkı",
+   "Name": "PY-MBL-K00_BSK_004",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BİSİKLET PARK DEMİRİ"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq$",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_060",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq0",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_077",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq1",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_078",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq2",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_079",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq3",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_080",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq4",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_081",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq5",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_082",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq6",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_083",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq7",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_084",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq8",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_069",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq9",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_070",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqA",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_071",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqB",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_072",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqC",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_073",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqD",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_074",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqE",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_075",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqF",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_076",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqG",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_001",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqH",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_002",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqI",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_003",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqJ",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_004",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqK",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_005",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqL",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_006",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqM",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_007",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqN",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_008",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqO",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_085",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqP",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_086",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqQ",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_087",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqR",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_088",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqS",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_089",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqT",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_090",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqU",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_091",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqV",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_092",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqW",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_045",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqX",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_046",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqY",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_047",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqZ",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_048",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHq_",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_059",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqa",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_049",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqb",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_050",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqc",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_051",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqd",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_052",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqe",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_037",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqf",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_038",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqg",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_039",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqh",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_040",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqi",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_041",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqj",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_042",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqk",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_043",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHql",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_044",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqm",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_061",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqn",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_062",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqo",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_063",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqp",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_064",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqq",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_065",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqr",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_066",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqs",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_067",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqt",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_068",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqu",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_053",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqv",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_054",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqw",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_055",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqx",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_056",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqy",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_057",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHqz",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_058",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr$",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_095",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr0",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_107",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr1",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_108",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr2",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_109",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr3",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_110",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr4",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_111",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr5",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_112",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr6",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_113",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr7",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_114",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr8",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_104",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr9",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_105",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrA",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_106",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrB",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_009",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrC",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_010",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrD",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_057",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrE",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_058",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrF",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_059",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrG",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_013",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrH",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_014",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrI",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_015",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrJ",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_016",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrK",
+   "class": "IfcFurniture",
+   "PredefinedType": "Saksı",
+   "Name": "PY-MBL-K00_SKS_001",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BETON SAKSI Ø90"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrL",
+   "class": "IfcFurniture",
+   "PredefinedType": "Saksı",
+   "Name": "PY-MBL-K00_SKS_002",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BETON SAKSI Ø90"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrM",
+   "class": "IfcFurniture",
+   "PredefinedType": "Saksı",
+   "Name": "PY-MBL-K00_SKS_003",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BETON SAKSI Ø90"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrN",
+   "class": "IfcFurniture",
+   "PredefinedType": "Saksı",
+   "Name": "PY-MBL-K00_SKS_004",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-BETON SAKSI Ø90"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrO",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_115",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrP",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_116",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrQ",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_117",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrR",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_118",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrS",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_119",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrT",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_120",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrU",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_011",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrV",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K00_BNK_012",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrW",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_017",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrX",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_018",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrY",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_019",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrZ",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_020",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHr_",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_094",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHra",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_021",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrb",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_022",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrc",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_023",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrd",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_024",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHre",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_009",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrf",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_010",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrg",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_011",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrh",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_012",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHri",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_013",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrj",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_014",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrk",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_015",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrl",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_016",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrm",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_096",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrn",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_097",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHro",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_098",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrp",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_099",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrq",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_100",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrr",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_101",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrs",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_102",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrt",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_103",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHru",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_025",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrv",
+   "class": "IfcLightFixture",
+   "PredefinedType": "POINTSOURCE",
+   "Name": "PY-AYN-K00_BLR_026",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_LightFixtureTypeCommon": {
+     "Reference": "PY-BOLLARD AYDINLATMA LED 12 W"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrw",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_054",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrx",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_055",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHry",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_AGC_056",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHrz",
+   "class": "IfcGeographicElement",
+   "PredefinedType": "VEGETATION",
+   "Name": "PY-COG-K00_CLI_093",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs$",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K01_BNK_004",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs0",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_007",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs1",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_008",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs2",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_009",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs3",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_010",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs4",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_011",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs5",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K03_BNK_001",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs6",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K03_BNK_002",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs7",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_012",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs8",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K02_BNK_001",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs9",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K02_BNK_002",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsA",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_001",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsB",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_002",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsC",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_003",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsD",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_004",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsE",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_005",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsF",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_006",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsG",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K03_BNK_004",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsO",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_013",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsP",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_014",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsQ",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_015",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsR",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_016",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsS",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_017",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsT",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_018",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsU",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K03_SKS_019",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsV",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K03_BNK_003",
+   "storey": "PY-BNK-K03",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsW",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_008",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsX",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_009",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsY",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_010",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsZ",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_011",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHs_",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K01_BNK_003",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsa",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K01_BNK_001",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsb",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bank",
+   "Name": "PY-MBL-K01_BNK_002",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-PEYZAJ BANKI 180 AHŞAP"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsc",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_012",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsd",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_013",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHse",
+   "class": "IfcFurniture",
+   "PredefinedType": "Çöp kutusu",
+   "Name": "PY-MBL-K00_COP_005",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-ÇÖP KUTUSU 40 L"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsf",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_001",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsg",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_002",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsh",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_003",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsi",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_004",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsj",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_005",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsk",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_006",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsl",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_007",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsm",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K02_SKS_001",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsn",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K02_SKS_002",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHso",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K02_SKS_003",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsp",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K02_SKS_004",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsq",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K02_SKS_005",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsr",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K02_SKS_006",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHss",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K02_SKS_007",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHst",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K02_SKS_008",
+   "storey": "PY-BNK-K02",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsu",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_014",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsv",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_015",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsw",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_016",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsx",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_017",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsy",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_018",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZHsz",
+   "class": "IfcFurniture",
+   "PredefinedType": "Bitki kasası",
+   "Name": "PY-MBL-K01_SKS_019",
+   "storey": "PY-BNK-K01",
+   "psets": {
+    "Pset_FurnitureTypeCommon": {
+     "Reference": "PY-TERAS BİTKİ KASASI 160x60 CORTEN"
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZU$3",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "PY-BNK-K01",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 3500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 784.52
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZU$4",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "PY-BNK-K02",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 7000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 927.69
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZU$5",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "PY-BNK-K03",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 10500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1013.99
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZU$6",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "PY-BNK-K04",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 14000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1304.22
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZU$7",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "PY-BNK-K05",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 17500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1270.44
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZU$O",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "PY-BNK-K06",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 21000.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1304.22
+    }
+   }
+  },
+  {
+   "GlobalId": "0oWozItojBZx$9e3XPZU$P",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "PY-BNK-K07",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 24500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 0.0
+    }
+   }
+  },
+  {
+   "GlobalId": "15Z0v90RiHrPC20026FoKR",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "PY-BNK-K00",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": 0.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1156.96
+    }
+   }
+  },
+  {
+   "GlobalId": "1snkEpC$e0XHNyRQLb4iD_",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "PY-ACL-K00_CIM_001_A02",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "PY-ÇİM ALAN"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "PY-ÇİM ALAN"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 1300.0,
+     "Width": 1300.0
+    }
+   }
+  },
+  {
+   "GlobalId": "21AKe_VxY1lr8JdJxhRram",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "PY-ACL-K00_PYANDEZITKAPLAMA3cm_002_A02",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Area": 0.408813
+    }
+   }
+  },
+  {
+   "GlobalId": "2vot5k27D88A41zf1vq5UL",
+   "class": "IfcSite",
+   "PredefinedType": "Yapı parseli",
+   "Name": "PY-SAH-260001_PARSEL",
+   "storey": null,
+   "psets": {
+    "ProjectGlobalPositioning": {
+     "CRSMapProjection": "Transverse Mercator (Gauss-Krüger 3°)",
+     "CRSMapZone": "TM30 (DOM 30°)",
+     "CRSVerticalDatum": "TUDKA99"
+    },
+    "Pset_Address": {
+     "AddressLines": [
+      "Abide-i Hürriyet mevkii, Şişli Mah."
+     ],
+     "PostalBox": "BELİRLENECEK",
+     "Region": "Şişli",
+     "Town": "İstanbul"
+    },
+    "Pset_LandRegistration": {
+     "LandID": "1039/24",
+     "LandTitleID": "BELİRLENECEK"
+    },
+    "Pset_SiteCommon": {
+     "FloorAreaRatio": 1.39,
+     "Reference": "Project Information",
+     "SiteCoverageRatio": 0.348,
+     "TotalArea": 6070.88
+    },
+    "TREpys_ParselOzellikSeti": {
+     "CekmeArka": 15.0,
+     "CekmeOn": 8.0,
+     "CekmeYan": 20.0,
+     "KAKS": 1.39,
+     "TAKS": 0.348
+    }
+   }
+  },
+  {
+   "GlobalId": "2vot5k27D88A41zf1vq5UM",
+   "class": "IfcBuilding",
+   "PredefinedType": null,
+   "Name": "PY-BNA-00_PIXELS_REFUSE_ORDER",
+   "storey": null,
+   "psets": {
+    "Pset_Address": {
+     "AddressLines": [
+      "Abide-i Hürriyet mevkii, Şişli Mah."
+     ],
+     "PostalBox": "BELİRLENECEK",
+     "Region": "Şişli",
+     "Town": "İstanbul"
+    },
+    "Pset_BuildingCommon": {
+     "BuildingID": "260001-00",
+     "ConstructionMethod": "Yeni inşaat",
+     "FireProtectionClass": "Yüksek bina (BYKHY, yapı yüksekliği > 21.50 m)",
+     "GrossPlannedArea": 10360.58,
+     "IsLandmarked": "UNKNOWN",
+     "IsPermanentID": false,
+     "NetPlannedArea": 9531.73,
+     "NumberOfStoreys": 5,
+     "OccupancyType": "Karma kullanım (ofis, konut, ticari, otopark)",
+     "Reference": "Project Information"
+    },
+    "Qto_BuildingBaseQuantities": {
+     "EavesHeight": 24500.0,
+     "FootPrintArea": 852.74,
+     "GrossFloorArea": 10360.58,
+     "Height": 24500.0,
+     "NetFloorArea": 9531.73
+    },
+    "TREpys_EmsalOzellikSeti": {
+     "EmsalArtirim": 0.0,
+     "EmsalDahil": 8436.99,
+     "EmsalHaric": 1923.59
+    }
+   }
+  },
+  {
+   "GlobalId": "2vot5k27D88A41zf1vq5UN",
+   "class": "IfcProject",
+   "PredefinedType": "Bina projesi",
+   "Name": "260001",
+   "storey": null,
+   "psets": {}
+  },
+  {
+   "GlobalId": "2zrMyt617ZCCS3FMPiE3iV",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "PY-ACL-K00_PYANDEZITKAPLAMA3cm_001_A02",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 1100.0,
+     "Width": 1100.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3CqszCEOmuXRkEMIzcn52s",
+   "class": "IfcGrid",
+   "PredefinedType": null,
+   "Name": "PY-AKS-AKS_SISTEMI_02",
+   "storey": "PY-BNK-K00",
+   "psets": {}
+  },
+  {
+   "GlobalId": "3GnOQCGbKAZCfd$Ec9_hOc",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "PY-ACL-K00_PYANDEZITKAPLAMA3cm_001_A01",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 49600.0,
+     "Width": 42617.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3Zu5Bv0LOHrPC10026FoQQ",
+   "class": "IfcBuildingStorey",
+   "PredefinedType": "Level:8mm Head",
+   "Name": "PY-BNK-B01",
+   "storey": null,
+   "psets": {
+    "Pset_BuildingStoreyCommon": {
+     "AboveGround": "UNKNOWN",
+     "ElevationOfSSLRelative": -3500.0,
+     "Reference": "8mm Head"
+    },
+    "Qto_BuildingStoreyBaseQuantities": {
+     "NetFloorArea": 1769.7
+    }
+   }
+  },
+  {
+   "GlobalId": "3hTwdiBmgMA0WRAbmU1uYy",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "PY-ACL-K00_PYANDEZITKAPLAMA3cm_002_A03",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 3300.0,
+     "Width": 9900.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3k6XHrzBY2EWpl7S3VUThE",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "PY-ACL-K00_PYANDEZITKAPLAMA3cm_002_A01",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Area": 0.408813
+    }
+   }
+  },
+  {
+   "GlobalId": "3l4EJcMEqSXbwOYvGu0Vo2",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "PY-ACL-K00_CIM_001_A01",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "PY-ÇİM ALAN"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "PY-ÇİM ALAN"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 1100.0,
+     "Width": 1100.0
+    }
+   }
+  },
+  {
+   "GlobalId": "3oX9kkuvQRYAClVJxjTMDD",
+   "class": "IfcOpeningElement",
+   "PredefinedType": "OPENING",
+   "Name": "PY-ACL-K00_PYANDEZITKAPLAMA3cm_002_A04",
+   "storey": "PY-BNK-K00",
+   "psets": {
+    "Pset_EnvironmentalImpactIndicators": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Pset_OpeningElementCommon": {
+     "Reference": "PY-ANDEZİT KAPLAMA 3cm"
+    },
+    "Qto_OpeningElementBaseQuantities": {
+     "Height": 3300.0,
+     "Width": 9900.0
+    }
+   }
+  }
+ ]
+}
