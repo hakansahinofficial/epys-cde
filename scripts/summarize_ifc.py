@@ -5,7 +5,7 @@ values. Geometry is left out. Objects are sorted by GlobalId.
 
 Examples:
   python scripts/summarize_ifc.py                      (all models in permit/, next to each IFC file)
-  python scripts/summarize_ifc.py permit/MM/x.ifc --out reports/summaries
+  python scripts/summarize_ifc.py "permit/MM/04_BIM Models/x.ifc" --out reports/summaries
 """
 import argparse
 import os
