@@ -57,13 +57,23 @@ class Pipeline(unittest.TestCase):
                 path.write_text(good.replace(old, new), encoding="utf-8")
                 self.assertEqual(run("scripts/validate_matrix.py", "--requirements", folder).returncode, 1)
 
-    def test_every_milestone_has_a_model_folder(self):
+    def test_every_milestone_has_all_folders(self):
         sys.path.insert(0, str(ROOT / "scripts"))
-        from common import DISCIPLINES, FOLDERS, MILESTONES
+        from common import DISCIPLINES, FOLDERS, MILESTONES, SUBFOLDERS
         self.assertEqual(FOLDERS.keys(), MILESTONES.keys())
         for folder in FOLDERS.values():
             for code in DISCIPLINES:
-                self.assertTrue((ROOT / folder / code).is_dir(), f"{folder}/{code}")
+                for sub in SUBFOLDERS:
+                    self.assertTrue((ROOT / folder / code / sub).is_dir(), f"{folder}/{code}/{sub}")
+
+    def test_only_the_model_folder_is_checked(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from common import MODEL_FOLDER, find_models
+        with tempfile.TemporaryDirectory() as tmp:
+            for sub in (MODEL_FOLDER, "06_Draft_Package"):
+                (Path(tmp) / "MM" / sub).mkdir(parents=True)
+                (Path(tmp) / "MM" / sub / "x.ifc").touch()
+            self.assertEqual(find_models(tmp), [("MM", "MM", Path(tmp) / "MM" / MODEL_FOLDER / "x.ifc")])
 
     def test_semicolon_csv_from_turkish_excel(self):
         sys.path.insert(0, str(ROOT / "scripts"))
